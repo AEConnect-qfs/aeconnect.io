@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://aeconnect.io/blog/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -195,6 +195,12 @@
   <url>
     <loc>https://aeconnect.io/blog/special-situation-reports-pv-intake/</loc>
     <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aeconnect.io/blog/safety-data-exchange-agreements-sdea/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
