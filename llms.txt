@@ -1,6 +1,6 @@
 # AE Connect
 
-> AE Connect is a reporter-facing adverse event e-Form for patients, HCPs and caregivers, which the company configures easily without IT or code. AI triage drafts the case for a reviewer to accept or override. The reviewed case can feed Oracle Argus, ArisGlobal LifeSphere, Veeva Vault Safety, or another safety database. Teams without a safety database can also keep cases and E2B(R3) files in AE Connect. You create a 14 day sandbox at https://app.aeconnect.io/register with your name, a company email, a password, your company name, and your role. After you verify the email, you are the admin of a new organization. The sandbox has unlimited cases. Old trial, pricing, and beta paths on this site 301 once to that signup page. Questions go to https://aeconnect.io/contact/ or https://aeconnect.io/demo/. The public site does not list plan prices. Annual plans are Starter, Growth, and Scale.
+> AE Connect is a reporter-facing adverse event e-Form for patients, HCPs and caregivers, which the company configures easily without IT or code. AI triage drafts the case for a reviewer to accept or override. Works alongside safety databases such as Argus, LifeSphere and Veeva Vault Safety through standard E2B(R3) files. Teams without a safety database can also keep cases and E2B(R3) files in AE Connect. You create a 14 day sandbox at https://app.aeconnect.io/register with your name, a company email, a password, your company name, and your role. After you verify the email, you are the admin of a new organization. The sandbox has unlimited cases. Old trial, pricing, and beta paths on this site 301 once to that signup page. Questions go to https://aeconnect.io/contact/ or https://aeconnect.io/demo/. The public site does not list plan prices. Annual plans are Starter, Growth, and Scale.
 
 AE Connect is a product of QORO Intelligence Inc., a Delaware corporation operating from the San Francisco Bay Area. The public site is https://aeconnect.io/. The self-serve workspace is https://aeconnect.io/app/. A separate sign-in application is linked from the marketing pages at https://app.aeconnect.io and is not this site.
 
@@ -8,12 +8,12 @@ AE Connect is a product of QORO Intelligence Inc., a Delaware corporation operat
 
 - PV case intake: a reporter-facing e-Form for patients, HCPs, and caregivers. The company configures it and shares a link. A safety person can also paste a narrative or upload PDF, Word, text, email, CSV, or an image. Files are parsed in the browser. Only the extracted text is sent for assessment.
 - The draft covers seriousness, a suggested MedDRA preferred term and system organ class, WHO-UMC causality, expectedness, whether regulatory reporting looks required, and a reporting timeline, each with a short rationale.
-- A reviewer accepts or overrides every field. The draft is decision support. AE Connect can feed any safety database. Teams without a safety database can also keep cases and E2B(R3) files in AE Connect. The draft is organized around ICSR concepts (seriousness, coding, causality, expectedness, timeline, narrative).
+- A reviewer accepts or overrides every field. The draft is decision support. Your team loads the E2B(R3) file and the case PDF into any safety database. Teams without a safety database can also keep cases and E2B(R3) files in AE Connect. The draft is organized around ICSR concepts (seriousness, coding, causality, expectedness, timeline, narrative).
 - Expectedness is a suggestion to check against the current company core data sheet or Investigator's Brochure. AE Connect does not author or version the CCDS.
 - Product quality complaint (PQC) narratives that include an adverse event can be pasted into the same intake. This is not a QMS or a complaint-handling system.
 - Aggregate reports (IND annual report, DSUR, PSUR, PBRER) are out of scope. Those stay with the safety database or the PV partner.
 - Supports signal detection with structured, coded case data. Your safety team uses that case data for signal detection in your safety database.
-- E2B(R3) ready ICSR case data you can feed to your safety database.
+- an E2B(R3) file and a case PDF your team loads into your safety database.
 - AE Connect is 21 CFR Part 11 validated. Validated by QORO for its intended use. Validation summary available on request. The workspace keeps an account scoped audit trail.
 
 ## What it does not do
@@ -38,15 +38,15 @@ AE Connect is a full app sold to biotech companies. You create a 14-day sandbox 
 - [Design partners](https://aeconnect.io/design-partners/): application form. No published results
 - [Features](https://aeconnect.io/features/): longer feature narrative published on the marketing site
 - [E2B(R3) checklist](https://aeconnect.io/e2b-r3-checklist/): readiness checklist with a Netlify lead form
-- [AE Intake Readiness Checklist](https://aeconnect.io/resources/ae-intake-checklist/): two-page checklist for AE and SAE intake and for the case data to have ready before an E2B(R3) file is prepared. The PDF is on the thank-you page after the form. AE Connect integrates the case with any safety database. Oracle Argus, ArisGlobal LifeSphere, and Veeva Vault Safety remain the system of record.
-- [Learn](https://aeconnect.io/learn/): index of notes on case intake and the reporting clock. E2B(R3) ready case data you can feed to your safety database. The notes do not claim a mortality effect.
+- [AE Intake Readiness Checklist](https://aeconnect.io/resources/ae-intake-checklist/): two-page checklist for AE and SAE intake and for the case data to have ready before an E2B(R3) file is prepared. The PDF is on the thank-you page after the form. AE Connect prepares an E2B(R3) file and a case PDF your team loads into any safety database. Oracle Argus, ArisGlobal LifeSphere, and Veeva Vault Safety remain the system of record.
+- [Learn](https://aeconnect.io/learn/): index of notes on case intake and the reporting clock. Your team loads the E2B(R3) file and the case PDF into your safety database. The notes do not claim a mortality effect.
 - [Six cited facts](https://aeconnect.io/learn/underreporting-facts/): ADR underreporting, Day 0, the 15-day expedited clock, onset-to-report lag, the openFDA death-outcome flag, and VigiBase. Each figure is sourced and limited on the page.
 - [Why many reactions never become a report](https://aeconnect.io/learn/why-reactions-are-never-reported/): the 2023 review of why healthcare professionals do not report, with the limit that those percentages are the share of studies, not an official rate.
 - [What late intake does](https://aeconnect.io/learn/what-late-intake-does/): Day 0 and the work that starts only after a valid case. A process description, not a mortality estimate.
 - [Education on reporting and intake](https://aeconnect.io/learn/education-commitment/): QORO's public-education commitment, funded with a dedicated education and awareness budget.
 - [AE Connect’s mission](https://aeconnect.io/learn/mission/): catch adverse drug reactions before it is too late. Not a claim that the software changes mortality.
 - [PVA / SDEA explained](https://aeconnect.io/learn/pharmacovigilance-agreement-pva-sdea/): a pharmacovigilance agreement (PVA, about the same job as an SDEA) is not software. Adverse event exchange and partner ICSR intake under that agreement.
-- [Electronic AE / ICSR intake that works with Oracle Argus (Safety One)](https://aeconnect.io/integrations/oracle-argus/): Oracle Argus integration. Consolidated Intake and the Argus intake form stay Oracle's. Not an Argus alternative.
+- [Electronic AE / ICSR intake that works with Oracle Argus (Safety One)](https://aeconnect.io/integrations/oracle-argus/): Works alongside Oracle Argus through standard E2B(R3) files. Consolidated Intake and the Argus intake form stay Oracle's. Not an Argus alternative.
 - [Electronic intake for ArisGlobal LifeSphere](https://aeconnect.io/integrations/arisglobal/): LifeSphere AE and ICSR intake. Not a LifeSphere alternative.
 - [Electronic intake for Veeva Vault Safety](https://aeconnect.io/integrations/veeva-vault-safety/): AE and ICSR intake in front of Vault Safety. Web Intake Forms and Inbox Items stay Veeva's. Not a Vault Safety alternative.
 - [Electronic AE intake vs IQVIA Vigilance Collect for biotech](https://aeconnect.io/integrations/iqvia-vigilance/): biotech electronic AE form and ICSR intake alongside IQVIA Vigilance Collect and Vigilance Intake. Not a full IQVIA Vigilance Platform or IQVIA services replacement. Not affiliated with IQVIA.
@@ -61,7 +61,7 @@ AE Connect is a full app sold to biotech companies. You create a 14-day sandbox 
 
 ## Guides
 
-Each guide has its own title, description, H1 and H2 structure, an FAQ with FAQPage JSON-LD, and a link to the workspace. Pages about Argus, LifeSphere, and Vault Safety describe how AE Connect integrates with those safety databases and with any other. They are not alternatives. Those products remain the system of record.
+Each guide has its own title, description, H1 and H2 structure, an FAQ with FAQPage JSON-LD, and a link to the workspace. Pages about Argus, LifeSphere, and Vault Safety describe how AE Connect works alongside those safety databases and others through standard E2B(R3) files. They are not alternatives. Those products remain the system of record.
 
 - [PV case intake forms](https://aeconnect.io/blog/pv-case-intake-forms/): what an intake form captures before the clock starts
 - [AE reporter forms for patients and healthcare professionals](https://aeconnect.io/blog/patient-hcp-ae-reporter-forms/): what a patient or HCP report must contain before Day 0. Spontaneous versus solicited, MedWatch versus the company record, ICH E2D(R1), GVP Module VI, and 21 CFR 314.80. AE Connect is a reporter-facing adverse event e-Form for patients, HCPs and caregivers. It is not MedWatch.
@@ -73,7 +73,7 @@ Each guide has its own title, description, H1 and H2 structure, an FAQ with FAQP
 - [Adverse event reporting: AE and SAE](https://aeconnect.io/blog/adverse-event-reporting-ae-sae/)
 - [SUSAR reporting](https://aeconnect.io/blog/susar-reporting-ind-sponsors/)
 - [Product quality complaint reporting](https://aeconnect.io/blog/product-quality-complaint-reporting/): not a QMS, and not a Field Alert Report
-- [E2B(R3) ICSR submissions](https://aeconnect.io/blog/e2b-r3-icsr-submissions/): the message standard. AE Connect integrates the case with the safety database, which remains the system of record
+- [E2B(R3) ICSR submissions](https://aeconnect.io/blog/e2b-r3-icsr-submissions/): the message standard. AE Connect prepares an E2B(R3) file and a case PDF your team loads into the safety database, which remains the system of record
 - [AI pharmacovigilance case processing](https://aeconnect.io/blog/ai-pharmacovigilance-case-processing/)
 - [PSUR, PBRER, and DSUR](https://aeconnect.io/blog/aggregate-reports-psur-pbrer-dsur/): aggregate-report basics the workspace does not write
 - [Works with Oracle Argus](https://aeconnect.io/blog/oracle-argus/) and the [Argus table](https://aeconnect.io/integrations/oracle-argus/)
