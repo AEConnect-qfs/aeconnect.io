@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IQVIA Vigilance Collect and AE intake | AE Connect</title>
+  <meta name="description" content="Electronic AE intake with AI triage and human review. Your team downloads an E2B(R3) file. Not a native Vigilance Collect connection." />
+  <link rel="canonical" href="https://aeconnect.io/integrations/iqvia-vigilance-collect/" />
+  <meta property="og:title" content="IQVIA Vigilance Collect and AE intake | AE Connect" />
+  <meta property="og:description" content="Electronic AE intake with AI triage and human review. Your team downloads an E2B(R3) file. Not a native Vigilance Collect connection." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aeconnect.io/integrations/iqvia-vigilance-collect/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IQVIA Vigilance Collect and AE intake | AE Connect" />
+  <meta name="twitter:description" content="Electronic AE intake with AI triage and human review. Your team downloads an E2B(R3) file. Not a native Vigilance Collect connection." />
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization", "logo": "https://aeconnect.io/brand/logo/logo-horizontal-light.png",
+      "@id": "https://aeconnect.io/#organization",
+      "name": "QORO Intelligence Inc.",
+      "url": "https://aeconnect.io/",
+      "email": "info@qfsnow.com"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aeconnect.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Works with", "item": "https://aeconnect.io/integrations/"},
+        {"@type": "ListItem", "position": 3, "name": "IQVIA Vigilance Collect", "item": "https://aeconnect.io/integrations/iqvia-vigilance-collect/"}
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "IQVIA Vigilance Collect and AE intake",
+      "description": "Electronic AE intake with AI triage and human review. Your team downloads an E2B(R3) file. Not a native Vigilance Collect connection.",
+      "url": "https://aeconnect.io/integrations/iqvia-vigilance-collect/",
+      "author": {
+        "@type": "Organization", "logo": "https://aeconnect.io/brand/logo/logo-horizontal-light.png",
+        "name": "QORO Intelligence Inc.",
+        "url": "https://aeconnect.io/"
+      },
+      "publisher": {"@id": "https://aeconnect.io/#organization"},
+      "mainEntityOfPage": "https://aeconnect.io/integrations/iqvia-vigilance-collect/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does AE Connect connect to IQVIA Vigilance Collect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no API connection and no IQVIA partnership. AE Connect is a separate electronic AE form. A reviewer accepts or overrides the draft. Your team downloads an E2B(R3) file and a case PDF and loads them into the safety database. Vigilance Collect remains IQVIA's product."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AE Connect the same product as Vigilance Collect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. IQVIA describes Vigilance Collect as its web and mobile portal for adverse event reports. AE Connect is not that portal and is not affiliated with IQVIA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does AE Connect submit the ICSR to FDA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The safety team loads the E2B(R3) file into its safety database, or uses a direct link to the regulatory portal the company already has. AE Connect does not send the file to FDA."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --navy:#F3F5F4; --teal:#4A6FA5; --slate:#5E6873; --light:#14202C; --white:#14202C; --border:#D5DBE0; --card:#FFFFFF; }
+    body { font-family: var(--ae-font-body); background: var(--navy); color: var(--light); line-height: 1.65; }
+    a { color: var(--teal); }
+    nav { position: sticky; top: 0; z-index: 20; display:flex; justify-content:space-between; align-items:center; height:64px; padding:0 28px; background: rgba(243,245,244,0.94); border-bottom:1px solid var(--border); }
+    .nav-logo { color: var(--white); font-weight:700; text-decoration:none; font-size:18px; }
+    .nav-logo span { color: var(--teal); }
+    .nav-links { display:flex; gap:20px; list-style:none; align-items:center; }
+    .nav-links a { color: var(--slate); text-decoration:none; font-size:13px; font-weight:500; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-cta { background: var(--teal); color: var(--navy) !important; padding: 8px 12px; border-radius: 6px; font-weight: 700 !important; }
+    main { max-width: 820px; margin: 0 auto; padding: 40px 22px 72px; }
+    .crumb { color: var(--slate); font-size: 13px; margin-bottom: 16px; }
+    .crumb a { color: var(--slate); }
+    h1 { color: var(--white); font-size: clamp(30px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.4px; margin-bottom: 14px; }
+    .lede { font-size: 18px; margin-bottom: 18px; }
+    h2 { color: var(--white); font-size: 24px; margin: 28px 0 8px; }
+    h3 { color: var(--white); font-size: 18px; margin: 18px 0 6px; }
+    p, li { margin-bottom: 12px; }
+    ul, ol { padding-left: 1.2em; margin-bottom: 12px; }
+    .card-grid { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .card h2, .card h3 { margin-top: 0; }
+    .card strong { color: var(--white); font-size: 28px; display:block; margin: 4px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 12px 0 18px; }
+    th, td { border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; padding: 10px 8px; }
+    th { color: var(--white); font-size: 13px; }
+    caption { text-align: left; color: var(--slate); font-size: 13px; margin-bottom: 8px; }
+    form { display: grid; gap: 12px; margin-top: 12px; }
+    label { display: block; color: var(--white); font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+    input, select, textarea { width: 100%; background: #FFFFFF; color: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font: inherit; }
+    textarea { min-height: 120px; }
+    button, .btn { display: inline-block; background: var(--teal); color: var(--navy); font-weight: 700; text-decoration: none; padding: 10px 16px; border-radius: 8px; border: 0; cursor: pointer; font: inherit; }
+    .btn-ghost { background: transparent; color: var(--white); border: 1px solid #5E6873; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 8px 0 16px; }
+    .lead-cta { margin: 28px 0; padding: 18px 18px 8px; border: 1px solid rgba(74,111,165,0.35); border-radius: 12px; background: rgba(74,111,165,0.06); }
+    .lead-cta h2 { margin-top: 0; }
+    .note { color: var(--slate); font-size: 14px; }
+    .hp { position: absolute; left: -10000px; height: 1px; overflow: hidden; }
+    footer { border-top: 1px solid var(--border); padding: 28px 22px 36px; color: var(--slate); font-size: 13px; }
+    .footer-inner { max-width: 820px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; }
+    .footer-inner h2 { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; }
+    .footer-inner ul { list-style: none; padding: 0; }
+    .footer-inner a { color: var(--light); }
+    .footer-bottom { max-width: 820px; margin: 16px auto 0; padding-top: 12px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .nav-links { display: none; }
+      .card-grid, .footer-inner { grid-template-columns: 1fr; }
+      table { display: block; overflow-x: auto; }
+    }
+</style>
+  <meta name="theme-color" content="#F3F5F4">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icons/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/app-icon-180.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:image" content="https://aeconnect.io/brand/og/default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="IQVIA Vigilance Collect and AE intake | AE Connect">
+  <meta name="twitter:image" content="https://aeconnect.io/brand/og/default.png">
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/brand.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="https://aeconnect.io/"><img class="brand-logo" src="/brand/logo/logo-horizontal-light.svg" alt="AE Connect" width="143" height="32"></a>
+  <ul class="nav-links">
+    <li><a href="https://aeconnect.io/product/">Product</a></li>
+    <li><a href="https://aeconnect.io/tech/">Tech</a></li>
+    <li><a href="https://aeconnect.io/solutions/pv-case-intake/">Solutions</a></li>
+    <li><a href="https://aeconnect.io/integrations/oracle-argus/">Works with</a></li>
+    <li><a href="https://aeconnect.io/blog/">Blog</a></li>
+    <li><a href="https://aeconnect.io/demo/">Book a demo</a></li>
+    <li><a href="https://aeconnect.io/learn/">Learn</a></li>
+    <li><a href="https://aeconnect.io/pipeline/">Pipeline</a></li>
+    <li><a href="https://aeconnect.io/resources/ae-intake-checklist/">Checklist</a></li>
+    <li><a class="nav-cta" href="https://app.aeconnect.io/register">Start the 14 day trial</a></li>
+  </ul>
+</nav>
+<main>
+  <p class="crumb"><a href="https://aeconnect.io/">Home</a> / <a href="https://aeconnect.io/integrations/">Works with</a> / IQVIA Vigilance Collect</p>
+  <h1>Electronic AE intake beside IQVIA Vigilance Collect</h1>
+  <p class="lede">AE Connect is an electronic adverse event form with AI triage and a person on every field. It is not IQVIA Vigilance Collect, and it does not connect to Vigilance Collect. IQVIA, Vigilance, and Vigilance Collect are names of their owner. AE Connect is not affiliated with IQVIA.</p>
+  <p>IQVIA's <a href="https://www.iqvia.com/solutions/safety-regulatory-compliance/safety-and-pharmacovigilance/iqvia-vigilance-platform/iqvia-vigilance-collect">Vigilance Collect</a> page describes a web and mobile portal. Patients, healthcare professionals, pharmacies, patient support programs, and medical representatives report an adverse event there. IQVIA says the portal stores the submission in an E2B+ format, checks the submission, and can create a case in a safety database through the E2B+ feature in many commercial safety systems. Those are IQVIA's steps. AE Connect does not use that E2B+ path and does not create a case inside Vigilance Collect.</p>
+  <h2>What AE Connect does instead</h2>
+  <p>The company configures a reporter-facing adverse event e-Form for patients, HCPs, and caregivers, without IT or code, and shares the link. A safety person can also paste a narrative or upload a file the company already has. AI triage drafts seriousness, a MedDRA suggestion, causality, expectedness, and a reporting clock. A reviewer accepts or overrides every field. Your team then downloads an ICSR as an E2B(R3) file and a case PDF.</p>
+  <p>From there the safety team has the same choices this site already describes. Load the file into the safety database the pharmacovigilance plan names. Keep the case and the file in AE Connect when there is no safety database yet. Or use a direct link to the regulatory portal the company already has. AE Connect does not send the file to FDA, and it does not log in to Vigilance Collect.</p>
+  <table>
+    <caption>What IQVIA's public page says Vigilance Collect does, and what AE Connect does. IQVIA can change that page.</caption>
+    <thead><tr><th scope="col">Job</th><th scope="col">IQVIA Vigilance Collect</th><th scope="col">What AE Connect does</th></tr></thead>
+    <tbody>
+    <tr><th scope="row">Reporter form</th><td>IQVIA describes a web and mobile portal for patients, healthcare professionals, pharmacies, patient support programs, and medical representatives.</td><td>A separate electronic AE form the company configures and shares. It is not Vigilance Collect.</td></tr>
+    <tr><th scope="row">Triage</th><td>IQVIA's page describes automatic checks on each submission. This site does not describe how a customer's Vigilance Collect tenant is configured.</td><td>An AI draft of seriousness, a suggested MedDRA term, causality, expectedness, and a reporting clock. A person accepts or overrides every field.</td></tr>
+    <tr><th scope="row">Case in a safety database</th><td>IQVIA says Collect can create a case in a safety database through an E2B+ feature found in many commercial safety systems.</td><td>Not that path. Your team downloads an E2B(R3) file and a case PDF and loads them into the safety database. Oracle Argus, ArisGlobal LifeSphere, and Veeva Vault Safety remain the system of record when the plan names one of them.</td></tr>
+    <tr><th scope="row">Sending the ICSR</th><td>Routing and the safety database stay with the Vigilance products the company licenses.</td><td>AE Connect does not submit the ICSR. The safety team uses its safety database, or a direct link to the regulatory portal it already has.</td></tr>
+    </tbody>
+  </table>
+  <p>The comparison with Vigilance Collect and Vigilance Intake, including why this is not an IQVIA Vigilance Platform replacement, is the <a href="https://aeconnect.io/integrations/iqvia-vigilance/">IQVIA Vigilance intake</a> page. If the safety database is Argus, LifeSphere, or Vault Safety, use <a href="https://aeconnect.io/integrations/oracle-argus/">electronic intake for Oracle Argus</a>, <a href="https://aeconnect.io/integrations/arisglobal/">electronic intake for LifeSphere</a>, or <a href="https://aeconnect.io/integrations/veeva-vault-safety/">electronic intake for Vault Safety</a>. What the case has to contain before the file is built is <a href="https://aeconnect.io/blog/icsr-intake/">ICSR intake</a>. The message standard is <a href="https://aeconnect.io/blog/e2b-r3-icsr-submissions/">E2B(R3) ICSR submissions</a>.</p>
+  <aside class="lead-cta">
+  <h2>Start a 14-day trial, or book a demo</h2>
+  <p>AE Connect is a reporter-facing adverse event e-Form for patients, HCPs and caregivers, which the company configures easily without IT or code. AI triage drafts seriousness, a MedDRA suggestion, causality, expectedness, and a reporting clock. A reviewer accepts or overrides every field. Works alongside safety databases such as Argus, LifeSphere and Veeva Vault Safety through standard E2B(R3) files. Teams without a safety database can also keep cases and E2B(R3) files in AE Connect. It does not connect to IQVIA Vigilance Collect.</p>
+  <p class="actions"><a class="btn" href="https://app.aeconnect.io/register">Start a 14-day trial</a> <a class="btn btn-ghost" href="https://aeconnect.io/demo/">Book a demo</a></p>
+</aside>
+  <p>Related: <a href="https://aeconnect.io/solutions/pv-case-intake/">PV case intake</a>, <a href="https://aeconnect.io/solutions/pv-partner-intake/">PV partner intake</a>, <a href="https://aeconnect.io/trust/">trust</a>.</p>
+  <section>
+<h2>Questions</h2>
+<h3>Does AE Connect connect to IQVIA Vigilance Collect?</h3>
+  <p>No. There is no API connection and no IQVIA partnership. AE Connect is a separate electronic AE form. A reviewer accepts or overrides the draft. Your team downloads an E2B(R3) file and a case PDF and loads them into the safety database. Vigilance Collect remains IQVIA's product.</p>
+<h3>Is AE Connect the same product as Vigilance Collect?</h3>
+  <p>No. IQVIA describes Vigilance Collect as its web and mobile portal for adverse event reports. AE Connect is not that portal and is not affiliated with IQVIA.</p>
+<h3>Does AE Connect submit the ICSR to FDA?</h3>
+  <p>No. The safety team loads the E2B(R3) file into its safety database, or uses a direct link to the regulatory portal the company already has. AE Connect does not send the file to FDA.</p>
+</section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h2>Product</h2>
+      <ul>
+        <li><a href="https://aeconnect.io/">Home</a></li>
+        <li><a href="https://aeconnect.io/product/">Product</a></li>
+        <li><a href="https://aeconnect.io/learn/">Learn</a></li>
+        <li><a href="https://aeconnect.io/pipeline/">Pipeline</a></li>
+        <li><a href="https://aeconnect.io/resources/ae-intake-checklist/">AE intake checklist</a></li>
+        <li><a href="https://aeconnect.io/demo/">Book a demo</a></li>
+        <li><a href="https://app.aeconnect.io/register">Start a 14-day trial</a></li>
+        <li><a href="https://aeconnect.io/trust/">Trust</a></li>
+        <li><a href="https://aeconnect.io/design-partners/">Design partners</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Solutions</h2>
+      <ul>
+        <li><a href="https://aeconnect.io/solutions/pv-case-intake/">PV case intake</a></li>
+        <li><a href="https://aeconnect.io/solutions/ae-sae-intake-form/">AE and SAE intake form</a></li>
+        <li><a href="https://aeconnect.io/solutions/susar-triage/">SUSAR triage</a></li>
+        <li><a href="https://aeconnect.io/solutions/pqc-intake/">PQC intake</a></li>
+        <li><a href="https://aeconnect.io/solutions/e2b-r3/">E2B(R3)</a></li>
+        <li><a href="https://aeconnect.io/solutions/aggregate-reports/">Aggregate reports</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Works with</h2>
+      <ul>
+        <li><a href="https://aeconnect.io/integrations/oracle-argus/">Oracle Argus</a></li>
+        <li><a href="https://aeconnect.io/integrations/arisglobal/">ArisGlobal LifeSphere</a></li>
+        <li><a href="https://aeconnect.io/integrations/veeva-vault-safety/">Veeva Vault Safety</a></li>
+        <li><a href="https://aeconnect.io/integrations/iqvia-vigilance/">IQVIA Vigilance intake</a></li>
+        <li><a href="https://aeconnect.io/integrations/iqvia-vigilance-collect/">IQVIA Vigilance Collect</a></li>
+        <li><a href="mailto:info@qfsnow.com">info@qfsnow.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 QORO Intelligence Inc.</span>
+    <span><a href="https://aeconnect.io/privacy/">Privacy</a> · <a href="https://aeconnect.io/terms/">Terms</a> · <a href="https://aeconnect.io/contact/">Contact</a></span>
+  </div>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ab1964ff4f094aefa751d8207c50f059"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
