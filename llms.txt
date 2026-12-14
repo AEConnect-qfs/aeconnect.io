@@ -46,15 +46,16 @@ AE Connect is a full app sold to biotech companies. You create a 14-day sandbox 
 - [Education on reporting and intake](https://aeconnect.io/learn/education-commitment/): QORO's public-education commitment, funded with a dedicated education and awareness budget.
 - [AE Connect’s mission](https://aeconnect.io/learn/mission/): catch adverse drug reactions before it is too late. Not a claim that the software changes mortality.
 - [PVA / SDEA explained](https://aeconnect.io/learn/pharmacovigilance-agreement-pva-sdea/): a pharmacovigilance agreement (PVA, about the same job as an SDEA) is not software. Adverse event exchange and partner ICSR intake under that agreement.
-- [Electronic AE / ICSR intake that works with Oracle Argus (Safety One)](https://aeconnect.io/integrations/oracle-argus/): Works alongside Oracle Argus through standard E2B(R3) files. Consolidated Intake and the Argus intake form stay Oracle's. Not an Argus alternative.
+- [Oracle Argus: E2B(R3) files and EDI](https://aeconnect.io/integrations/oracle-argus/): Works alongside Oracle Argus through standard E2B(R3) files the team loads into Argus. Argus Interchange and the EDI gateway stay Oracle's. Not an Argus API connection and not an Oracle partnership.
 - [Electronic intake for ArisGlobal LifeSphere](https://aeconnect.io/integrations/arisglobal/): LifeSphere AE and ICSR intake. Not a LifeSphere alternative.
 - [Electronic intake for Veeva Vault Safety](https://aeconnect.io/integrations/veeva-vault-safety/): AE and ICSR intake in front of Vault Safety. Web Intake Forms and Inbox Items stay Veeva's. Not a Vault Safety alternative.
 - [Electronic AE intake vs IQVIA Vigilance Collect for biotech](https://aeconnect.io/integrations/iqvia-vigilance/): biotech electronic AE form and ICSR intake alongside IQVIA Vigilance Collect and Vigilance Intake. Not a full IQVIA Vigilance Platform or IQVIA services replacement. Not affiliated with IQVIA.
+- [IQVIA Vigilance Collect and AE intake](https://aeconnect.io/integrations/iqvia-vigilance-collect/): electronic AE form with AI triage and human review. The safety team downloads an E2B(R3) file and a case PDF and loads them into the safety database, or uses a direct link to the regulatory portal. Not a native Vigilance Collect connection, not an API, and not an IQVIA partnership.
 - [PV partner / CRO case intake](https://aeconnect.io/solutions/pv-partner-intake/): ICSR intake your team or CRO uses. Works with Argus, Vault Safety, and LifeSphere. PrimeVigilance and PharmaLex are example PV service models only, not alternatives or affiliations.
 - [Pipeline](https://aeconnect.io/pipeline/): products in development. AE Connect is live. PQC Connect (product quality complaint intake and workflow) and Combined AE/PQC Connect (unified adverse-event and product-quality-complaint intake) are coming soon and are not available for purchase. No ship date is stated.
 - [Blog](https://aeconnect.io/blog/): pharmacovigilance notes for small biotech teams
 - [E2B(R3) ICSR submission guide](https://aeconnect.io/blog/ich-e2b-r3-deadline-biotech-guide/): what the electronic ICSR requirement means for small sponsors
-- [Argus, Safety One, and Veeva for early-phase teams](https://aeconnect.io/blog/veeva-argus-overkill-early-phase-biotech/)
+- [Is Argus or Vault overkill for early biotech?](https://aeconnect.io/blog/veeva-argus-overkill-early-phase-biotech/)
 - [AE intake vs full pharmacovigilance](https://aeconnect.io/blog/ae-intake-vs-pharmacovigilance/)
 - [First-IND PV plan, CCDS, and aggregate reports](https://aeconnect.io/blog/pv-plan-first-ind-what-small-biotechs-get-wrong/)
 - [The drug safety inbox](https://aeconnect.io/blog/drug-safety-inbox-small-biotech-reality/)
@@ -74,8 +75,8 @@ Each guide has its own title, description, H1 and H2 structure, an FAQ with FAQP
 - [Duplicate ICSR detection at case intake](https://aeconnect.io/blog/duplicate-icsr-detection/): how to tell one case reported twice from a follow up or a linked report. GVP Module VI Addendum I, ICH E2D(R1) section 6.6, and the E2B(R3) identifiers C.1.1, C.1.8.1, C.1.9.1, and C.1.10.r. A person confirms the match. AE Connect does not run that comparison.
 - [Adverse event reporting: AE and SAE](https://aeconnect.io/blog/adverse-event-reporting-ae-sae/)
 - [SUSAR reporting](https://aeconnect.io/blog/susar-reporting-ind-sponsors/)
-- [Product quality complaint reporting](https://aeconnect.io/blog/product-quality-complaint-reporting/): not a QMS, and not a Field Alert Report
-- [E2B(R3) ICSR submissions](https://aeconnect.io/blog/e2b-r3-icsr-submissions/): the message standard. AE Connect prepares an E2B(R3) file and a case PDF your team loads into the safety database, which remains the system of record
+- [Product complaint intake vs an adverse event](https://aeconnect.io/blog/product-quality-complaint-reporting/): product complaint intake when a person may also be harmed. Not a QMS, and not a Field Alert Report.
+- [E2B(R3) ICSR submissions: the case first](https://aeconnect.io/blog/e2b-r3-icsr-submissions/): the message standard. The case has to be complete before the file. AE Connect prepares an E2B(R3) file and a case PDF your team loads into the safety database, which remains the system of record.
 - [AI pharmacovigilance case processing](https://aeconnect.io/blog/ai-pharmacovigilance-case-processing/)
 - [PSUR, PBRER, and DSUR](https://aeconnect.io/blog/aggregate-reports-psur-pbrer-dsur/): aggregate-report basics the workspace does not write
 - [Works with Oracle Argus](https://aeconnect.io/blog/oracle-argus/) and the [Argus table](https://aeconnect.io/integrations/oracle-argus/)

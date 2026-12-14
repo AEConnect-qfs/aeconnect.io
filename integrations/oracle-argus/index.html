@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AE Connect | Electronic AE / ICSR intake that works with Oracle Argus (Safety One)</title>
-  <meta name="description" content="Works alongside Oracle Argus: electronic AE and ICSR intake that works with Oracle Argus, including Safety One Argus. Consolidated Intake and the Argus intake form stay Oracle's. Not an Argus alternative." />
+  <title>Oracle Argus: E2B(R3) files and EDI | AE Connect</title>
+  <meta name="description" content="AE Connect prepares an E2B(R3) file and a case PDF your team loads into Oracle Argus. EDI and the gateway stay in Argus Interchange." />
   <link rel="canonical" href="https://aeconnect.io/integrations/oracle-argus/" />
-  <meta property="og:title" content="AE Connect | Electronic AE / ICSR intake that works with Oracle Argus (Safety One)" />
-  <meta property="og:description" content="Works alongside Oracle Argus: electronic AE and ICSR intake that works with Oracle Argus, including Safety One Argus. Consolidated Intake and the Argus intake form stay Oracle's. Not an Argus alternative." />
+  <meta property="og:title" content="Oracle Argus: E2B(R3) files and EDI | AE Connect" />
+  <meta property="og:description" content="AE Connect prepares an E2B(R3) file and a case PDF your team loads into Oracle Argus. EDI and the gateway stay in Argus Interchange." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://aeconnect.io/integrations/oracle-argus/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AE Connect | Electronic AE / ICSR intake that works with Oracle Argus (Safety One)" />
-  <meta name="twitter:description" content="Works alongside Oracle Argus: electronic AE and ICSR intake that works with Oracle Argus, including Safety One Argus. Consolidated Intake and the Argus intake form stay Oracle's. Not an Argus alternative." />
+  <meta name="twitter:title" content="Oracle Argus: E2B(R3) files and EDI | AE Connect" />
+  <meta name="twitter:description" content="AE Connect prepares an E2B(R3) file and a case PDF your team loads into Oracle Argus. EDI and the gateway stay in Argus Interchange." />
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -49,8 +49,8 @@
     },
     {
       "@type": "WebPage",
-      "name": "Electronic AE / ICSR intake that works with Oracle Argus (Safety One)",
-      "description": "Works alongside Oracle Argus: electronic AE and ICSR intake that works with Oracle Argus, including Safety One Argus. Consolidated Intake and the Argus intake form stay Oracle's. Not an Argus alternative.",
+      "name": "Oracle Argus: E2B(R3) files and EDI",
+      "description": "AE Connect prepares an E2B(R3) file and a case PDF your team loads into Oracle Argus. EDI and the gateway stay in Argus Interchange.",
       "url": "https://aeconnect.io/integrations/oracle-argus/",
       "author": {
         "@type": "Organization", "logo": "https://aeconnect.io/brand/logo/logo-horizontal-light.png",
@@ -87,6 +87,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "AE Connect prepares an E2B(R3) file and a case PDF your team loads into Argus and into any other safety database. Argus remains the system of record for the E2B(R3) file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does AE Connect connect to Argus by EDI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. EDI and the gateway are Argus Interchange. AE Connect prepares an E2B(R3) file and a case PDF. Your team loads them into Argus. AE Connect does not configure Oracle B2B, Axway, or the Argus Console profile, and it does not send the file to FDA."
           }
         }
       ]
@@ -155,7 +163,7 @@
   <meta property="og:image" content="https://aeconnect.io/brand/og/default.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="627">
-  <meta property="og:image:alt" content="AE Connect | Electronic AE / ICSR intake that works with Oracle Argus (Safety One)">
+  <meta property="og:image:alt" content="Oracle Argus: E2B(R3) files and EDI | AE Connect">
   <meta name="twitter:image" content="https://aeconnect.io/brand/og/default.png">
   <link rel="stylesheet" href="/assets/tokens.css">
   <link rel="stylesheet" href="/assets/brand.css">
@@ -197,6 +205,15 @@
     <tr><th scope="row">Aggregate reports</th><td>Oracle documents periodic reports in Argus Safety, and Argus Dossier for PSUR dossier work, as separate capabilities.</td><td>AE Connect does not write a PSUR, PBRER, DSUR, or IND annual report.</td></tr>
     </tbody>
   </table>
+  <h2 id="e2b-edi">Getting cases into Argus: E2B(R3) files and EDI</h2>
+  <p>Teams ask how Oracle Argus Safety EDI works when they want a case in Argus, and then want that case exchanged with a partner or an authority. Those two jobs are Oracle's. AE Connect sits in front of them. The case has to be complete before the file is useful. That list is <a href="https://aeconnect.io/blog/icsr-intake/">ICSR intake</a>.</p>
+  <h3>The file your team loads</h3>
+  <p>AE Connect is an electronic AE intake form. Patients, HCPs, and caregivers submit it, or a safety person pastes a narrative the company already has. AI triage drafts the case. A person accepts or overrides every field. Your team then downloads an E2B(R3) file and a case PDF and loads them into Argus. Teams can also keep the case and the file in AE Connect, or use a direct link to the regulatory portal the company already has. AE Connect does not log in to Argus, does not call an Argus API, and does not open the EDI gateway.</p>
+  <h3>What Oracle documents for import</h3>
+  <p>The <a href="https://docs.oracle.com/en/industries/life-sciences/argus-safety/2026.1.01/aeoba/oracle-life-sciences-argus-interchange-users-guide.pdf">Argus Interchange User's Guide for release 2026.1.01</a> says ICSR import supports both E2B(R2) and E2B(R3) reports. Argus decides which message arrived by using the E2B profile configured for the receiving agency in the Argus Console. The same guide says the product supplies profiles to import ICH, PMDA, EMA, and FDA E2B(R2) messages, and EMA and PMDA E2B(R3) messages. It also says that if the incoming message is identified as an ICH E2B(R3) message, the application downgrades it to ICH E2B(R2) before import. Your tenant's profiles can differ from that guide. AE Connect does not configure them. Confirm the profile with the team that administers Argus before anyone treats an imported file as the case of record. The case PDF is the readable copy that travels with the file.</p>
+  <h3>What EDI means in Argus</h3>
+  <p>EDI, in this product, is the gateway Argus uses to exchange E2B reports with other systems. The <a href="https://docs.oracle.com/en/industries/life-sciences/argus-safety/2026.1.01/aeoao/install-configure-axway-b2bi.html">2026.1.01 install guide for Axway B2Bi</a> says either Oracle B2B or Axway B2Bi is required for E2B report exchange, and that you choose one. The <a href="https://docs.oracle.com/en/industries/life-sciences/argus-safety/8.4.4/aeoba/service-configuration.html">Interchange service configuration page for Argus Safety 8.4.4</a> describes a gateway choice of blank, Oracle B2B, or Axway Cyclone, plus an EDI database and import settings. Version and subscription decide which screen you see. That gateway is how Argus sends and receives E2B. It is not a connection AE Connect opens, and AE Connect is not affiliated with Oracle.</p>
+  <p>Submission to FDA stays on the path the company is already set up to use, whether that is ESG NextGen from the safety database or the Safety Reporting Portal. The <a href="https://aeconnect.io/blog/e2b-r3-icsr-submissions/">E2B(R3) ICSR submissions</a> note separates the file from the act of sending it. Companies still comparing a typed industry form with those paths can read the <a href="https://aeconnect.io/blog/medwatch-3500a-alternative/">MedWatch 3500A alternative</a> note.</p>
   <p>Sources: <a href="https://docs.oracle.com/en/industries/life-sciences/argus-safety/index.html">Argus Safety documentation</a>, the <a href="https://docs.oracle.com/en/industries/life-sciences/argus-safety/8.4.3/acadm/components-your-oracle-argus-cloud-service-subscription.html">Argus Cloud subscription components</a> page, and <a href="https://docs.oracle.com/en/industries/life-sciences/safety-one-argus/2026.1.01/user-guide/safety-one-intake.html">About Consolidated Intake</a>. Oracle, Argus, and Safety One are names of their owner. AE Connect is not affiliated with Oracle. Oracle can change those pages.</p>
   <p>AE Connect works alongside safety databases such as Argus, LifeSphere and Veeva Vault Safety through standard E2B(R3) files. A reviewer accepts or overrides the draft, and your team loads the E2B(R3) file and the case PDF into the safety database. Oracle Argus, ArisGlobal LifeSphere, and Veeva Vault Safety remain the system of record.</p>
   <aside class="lead-cta">
@@ -215,6 +232,8 @@
   <p>Yes. Working alongside Oracle Argus means the reviewer accepts the draft, then your team loads the E2B(R3) file and the case PDF into Argus. Argus remains the system of record. This is not an Argus alternative.</p>
 <h3>Does AE Connect submit the E2B(R3) file?</h3>
   <p>AE Connect prepares an E2B(R3) file and a case PDF your team loads into Argus and into any other safety database. Argus remains the system of record for the E2B(R3) file.</p>
+<h3>Does AE Connect connect to Argus by EDI?</h3>
+  <p>No. EDI and the gateway are Argus Interchange. AE Connect prepares an E2B(R3) file and a case PDF. Your team loads them into Argus. AE Connect does not configure Oracle B2B, Axway, or the Argus Console profile, and it does not send the file to FDA.</p>
 </section>
 </main>
 <footer>
@@ -251,6 +270,7 @@
         <li><a href="https://aeconnect.io/integrations/arisglobal/">ArisGlobal LifeSphere</a></li>
         <li><a href="https://aeconnect.io/integrations/veeva-vault-safety/">Veeva Vault Safety</a></li>
         <li><a href="https://aeconnect.io/integrations/iqvia-vigilance/">IQVIA Vigilance intake</a></li>
+        <li><a href="https://aeconnect.io/integrations/iqvia-vigilance-collect/">IQVIA Vigilance Collect</a></li>
         <li><a href="mailto:info@qfsnow.com">info@qfsnow.com</a></li>
       </ul>
     </div>
