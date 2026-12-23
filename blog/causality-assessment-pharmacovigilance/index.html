@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Causality assessment in pharmacovigilance: WHO-UMC and ICH E2A | AE Connect</title>
+  <meta name="description" content="Causality assessment in pharmacovigilance. WHO-UMC categories, ICH E2A reasonable possibility, FDA 21 CFR 312.32, and the intake fields that decide it." />
+  <meta name="author" content="QORO Team" />
+  <link rel="canonical" href="https://aeconnect.io/blog/causality-assessment-pharmacovigilance/" />
+  <meta property="og:title" content="Causality assessment in pharmacovigilance: WHO-UMC, ICH E2A, and the intake fields that decide it" />
+  <meta property="og:description" content="Causality assessment in pharmacovigilance. WHO-UMC categories, ICH E2A reasonable possibility, FDA 21 CFR 312.32, and the intake fields that decide it." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://aeconnect.io/blog/causality-assessment-pharmacovigilance/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Causality assessment in pharmacovigilance: WHO-UMC and ICH E2A | AE Connect" />
+  <meta name="twitter:description" content="Causality assessment in pharmacovigilance. WHO-UMC categories, ICH E2A reasonable possibility, FDA 21 CFR 312.32, and the intake fields that decide it." />
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Causality assessment in pharmacovigilance: WHO-UMC, ICH E2A, and the intake fields that decide it",
+  "description": "Causality assessment in pharmacovigilance. WHO-UMC categories, ICH E2A reasonable possibility, FDA 21 CFR 312.32, and the intake fields that decide it.",
+  "url": "https://aeconnect.io/blog/causality-assessment-pharmacovigilance/",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "author": {"@type": "Organization", "name": "QORO Intelligence Inc.", "url": "https://aeconnect.io/"},
+  "publisher": {"@type": "Organization", "name": "QORO Intelligence Inc.", "url": "https://aeconnect.io/", "logo": {"@type": "ImageObject", "url": "https://aeconnect.io/brand/logo/logo-horizontal-light.png"}},
+  "image": "https://aeconnect.io/brand/og/default.png",
+  "mainEntityOfPage": "https://aeconnect.io/blog/causality-assessment-pharmacovigilance/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is causality assessment in pharmacovigilance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Causality assessment in pharmacovigilance is the medical judgment of whether a medicinal product caused an adverse event. ICH E2A treats a causal relationship as at least a reasonable possibility when the relationship cannot be ruled out. FDA 21 CFR 312.32 uses the same idea for a suspected adverse reaction: reasonable possibility means there is evidence to suggest a causal relationship. WHO-UMC causality is a separate, more detailed scale. It classifies the same facts as Certain, Probable/Likely, Possible, Unlikely, Conditional/Unclassified, or Unassessable/Unclassifiable. The assessment does not prove the connection. It records the judgment so a reviewer can defend it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a spontaneous report need a WHO-UMC causality category before it is valid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. EU GVP Module VI section VI.A.1.1 says that if an event is spontaneously reported, even if the relationship is unknown or unstated, it meets the definition of an adverse reaction, unless the reporter specifically states that the event is unrelated or that a causal relationship can be excluded. ICH E2A says the same for marketed drugs: spontaneous reports usually imply causality. WHO-UMC causality is still useful for the medical review. It is not the gate that makes a spontaneous case valid. A solicited report from a clinical trial, a registry, or a patient support program is different. GVP section VI.B.1.2 requires an appropriate causality assessment before that report is treated as a suspected adverse reaction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who decides causality for an IND safety report, the investigator or the sponsor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under 21 CFR 312.32, the sponsor decides. The sponsor reports an adverse event as a suspected adverse reaction only if there is evidence to suggest a causal relationship. 21 CFR 312.64(b) still requires the investigator to report every serious adverse event immediately, whether or not it is considered drug related, and to include an assessment of whether there is a reasonable possibility that the drug caused the event. ICH E2A says a case qualifies as an adverse drug reaction if either the reporting health care professional or the sponsor judges a reasonable suspected causal relationship. The FDA guidance for industry issued on 15 December 2025 notes that difference. The guidance is not binding. The regulation is the requirement. Keep both opinions on the case."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which intake fields make WHO-UMC causality assessable on Day 0?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The reviewer needs the suspect product start and stop dates and the dose, the event onset and resolution dates, the action taken with the drug and the dechallenge outcome, whether the drug was given again and what happened, concomitant medications, relevant medical history, and the reporter causality opinion. Without those fields the case often lands as Possible, Conditional/Unclassified, or Unassessable/Unclassifiable, because the time relationship, the alternative causes, or the withdrawal information is missing. Follow up can fill the gaps later. The 7 day or 15 day reporting clock does not wait for that follow up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where does causality sit in an E2B(R3) file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ICH E2B(R3) carries relatedness in the drug reaction matrix G.k.9.i. The repeating assessment is G.k.9.i.2.r, with source of assessment in G.k.9.i.2.r.1, method of assessment in G.k.9.i.2.r.2, and result of assessment in G.k.9.i.2.r.3. Those three elements are free text. The guide does not require a WHO-UMC vocabulary. Rechallenge sits in G.k.9.i.4. Action taken with the drug sits in G.k.8. For a spontaneous report where the relationship is unstated, the implementation guide says G.k.9.i.1 through G.k.9.i.2.r.3 should be left blank unless local regulation requires otherwise. The company assessment can still be written in those elements, and sender comments in H.4 can explain it."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --navy:#F3F5F4; --teal:#4A6FA5; --slate:#5E6873; --light:#14202C; --white:#14202C; --border:#D5DBE0; }
+    body { font-family: var(--ae-font-body); background: var(--navy); color: var(--light); line-height: 1.7; }
+    a { color: var(--teal); }
+    nav { display:flex; justify-content:space-between; align-items:center; height:64px; padding:0 32px; border-bottom:1px solid var(--border); }
+    .nav-logo { color: var(--white); font-weight:700; text-decoration:none; font-size:18px; }
+    .nav-links { display:flex; gap:22px; list-style:none; }
+    .nav-links a { color: var(--slate); text-decoration:none; font-size:13px; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+    .crumb { color: var(--slate); font-size: 13px; margin-bottom: 18px; }
+    .crumb a { color: var(--slate); }
+    h1 { color: var(--white); font-size: clamp(30px, 4vw, 42px); line-height: 1.15; letter-spacing: -0.4px; margin-bottom: 12px; }
+    .by { color: var(--slate); margin-bottom: 22px; font-size: 14px; }
+    h2 { color: var(--white); font-size: 24px; margin: 28px 0 8px; }
+    h3 { color: var(--white); font-size: 18px; margin: 18px 0 6px; }
+    p, li { margin-bottom: 12px; }
+    ul, ol { padding-left: 1.2em; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+    @media (max-width: 800px) { table { display: block; overflow-x: auto; } }
+    th { color: var(--white); }
+    .related, .faq { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .cta { margin-top: 28px; padding: 18px 18px 6px; border: 1px solid rgba(74,111,165,0.35); border-radius: 12px; background: rgba(74,111,165,0.06); }
+    .cta h2 { margin-top: 0; }
+    .btn { display: inline-block; background: var(--teal); color: var(--navy); font-weight: 700; text-decoration: none; padding: 10px 16px; border-radius: 8px; }
+    footer { border-top: 1px solid var(--border); padding: 22px 32px 32px; color: var(--slate); font-size: 13px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    footer a { color: var(--light); }
+    @media (max-width: 800px) { .nav-links { display:none; } }
+    .lead-cta { margin: 28px 0; padding: 18px 18px 8px; border: 1px solid rgba(74,111,165,0.35); border-radius: 12px; background: rgba(74,111,165,0.06); }
+    .lead-cta h2 { margin-top: 0; }
+    .lead-cta .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .lead-cta .btn { display: inline-block; background: var(--teal, #4A6FA5); color: var(--navy, #F3F5F4); font-weight: 700; text-decoration: none; padding: 10px 16px; border-radius: 8px; }
+    .lead-cta .btn-ghost { background: transparent; color: var(--white, #14202C); border: 1px solid #5E6873; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aeconnect.io/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://aeconnect.io/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "Causality assessment in pharmacovigilance: WHO-UMC, ICH E2A, and the intake fields that decide it", "item": "https://aeconnect.io/blog/causality-assessment-pharmacovigilance/"}
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#F3F5F4">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icons/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/app-icon-180.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:image" content="https://aeconnect.io/brand/og/default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Causality assessment in pharmacovigilance: WHO-UMC and ICH E2A | AE Connect">
+  <meta name="twitter:image" content="https://aeconnect.io/brand/og/default.png">
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/brand.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="https://aeconnect.io/"><img class="brand-logo" src="/brand/logo/logo-horizontal-light.svg" alt="AE Connect" width="143" height="32"></a>
+  <ul class="nav-links">
+    <li><a href="https://aeconnect.io/product/">Product</a></li>
+    <li><a href="https://aeconnect.io/features/">Features</a></li>
+    <li><a href="https://aeconnect.io/blog/">Blog</a></li>
+    <li><a href="https://aeconnect.io/contact/">Contact</a></li>
+    <li><a href="https://aeconnect.io/app/">Workspace</a></li>
+    <li><a href="https://aeconnect.io/demo/">Demo</a></li>
+    <li><a href="https://aeconnect.io/learn/">Learn</a></li>
+    <li><a href="https://aeconnect.io/pipeline/">Pipeline</a></li>
+    <li><a href="https://aeconnect.io/resources/ae-intake-checklist/">Checklist</a></li>
+  </ul>
+</nav>
+<header class="brand-hero">
+  <p class="crumb"><a href="https://aeconnect.io/">Home</a> / <a href="https://aeconnect.io/blog/">Blog</a> / Causality</p>
+  <h1>Causality assessment in pharmacovigilance: WHO-UMC, ICH E2A, and the intake fields that decide it</h1>
+  <p class="by">QORO Team · 23 December 2026 · about 16 minutes</p>
+</header>
+<main>
+  <p>A site coordinator emails drug safety on Tuesday. The message says a subject was hospitalized with hepatitis, names the investigational product, and adds that the investigator thinks it is unrelated. There is no start date, no stop date, no onset date, no concomitant list, and no note of what happened after the drug was held. The medical monitor opens the thread on Wednesday and is asked for a causality call before the 15 day IND clock runs out. That call is already late, because the facts the call needs were never asked. Causality assessment in pharmacovigilance is a medical judgment. It is also an intake problem. If PV case intake does not capture the time course, the dechallenge, the alternative causes, and the reporter opinion, the reviewer is guessing while the reporting clock is already running.</p>
+  <p>This page is for small biotech safety leads, medical monitors, and clinical or PV teams who still take AE, SAE, and SUSAR reports through a shared inbox. It covers the regulatory standard, the WHO-UMC categories, the fields that make a case assessable on Day 0, and how those fields travel in an E2B(R3) file. The <a href="https://aeconnect.io/blog/day-zero-pharmacovigilance-reporting-clock/">Day 0 reporting clock</a> is when the case starts. This page is whether the case can be judged.</p>
+
+  <h2>Causality breaks down before a reviewer opens the case</h2>
+  <p>Biotechs that rely on a shared email inbox for AE intake miss required information. The missing items are ordinary: drug start and stop dates, event onset timing, dechallenge and rechallenge outcomes, concomitant medications, medical history, and reporter causality. A narrative that says the patient developed a rash after starting the study drug can still be a valid spontaneous report. It is a poor record for a causality assessment. The reviewer cannot tell whether the rash began on day 2 or day 40, whether the drug was stopped, whether the rash improved, or whether an antibiotic started the same week.</p>
+  <p>The follow up cycle then starts late. Someone writes back to the site, or to the physician, and asks the questions the first message should have answered. Meanwhile the 7 day or 15 day reporting clock is already running. An unexpected fatal or life threatening suspected adverse reaction under <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-312/subpart-B/section-312.32">21 CFR 312.32(c)(2)</a> is notified to FDA as soon as possible and no later than 7 calendar days after the sponsor's initial receipt. A serious and unexpected suspected adverse reaction uses the 15 calendar day IND safety report in paragraph (c)(1). Waiting for a complete causality file does not pause either clock. <a href="https://aeconnect.io/blog/follow-up-reports-missing-information/">Follow up reports</a> are how the missing facts arrive. They are not a reason to leave the first record blank.</p>
+  <p>The patient safety problem is the same as the compliance problem. A serious case that cannot be assessed is a case nobody has fully evaluated. The company may still have to report it. It cannot yet say, with a written reason, whether the product is a reasonable possible cause. That is the gap an adverse event intake form is meant to close: ask the causality facts at first contact, save what is still unknown, and leave a record a reviewer can actually use.</p>
+
+  <h2>The regulatory standard is a reasonable possibility, not proof</h2>
+  <p>Causality in a safety report is not a finding that the drug caused the event. It is a finding that a causal relationship is at least a reasonable possibility. The documents use slightly different words for that idea, and a small team has to keep the words apart.</p>
+  <p><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e2a-clinical-safety-data-management-definitions-and-standards-expedited-reporting">ICH E2A</a>, Clinical Safety Data Management: Definitions and Standards for Expedited Reporting, defines an adverse event as any untoward medical occurrence in a patient or clinical investigation subject administered a pharmaceutical product, which does not necessarily have a causal relationship with the treatment. An adverse drug reaction, in the preapproval clinical setting, is a noxious and unintended response to a medicinal product. The ICH E2A reasonable possibility standard is that sentence: a causal relationship between a medicinal product and an adverse event is at least a reasonable possibility, that is, the relationship cannot be ruled out. The expression reasonable causal relationship is meant to convey that there are facts, evidence, or arguments to suggest a causal relationship. ICH E2A also notes that many scales are in use, and that there was no standard international nomenclature when the guideline was written. WHO-UMC causality is one of the scales teams now use. ICH E2A itself does not require that scale.</p>
+  <p>For clinical investigation cases, ICH E2A says causality assessment is required. All cases judged by either the reporting health care professional or the sponsor as having a reasonable suspected causal relationship to the medicinal product qualify as adverse drug reactions. For purposes of reporting, adverse event reports associated with marketed drugs, the spontaneous reports, usually imply causality. Expedited reporting of serious events from clinical investigations that are considered not related to study product is ordinarily inappropriate, whether the event is expected or not. That is why a trial case needs a causality judgment before it becomes a SUSAR. The <a href="https://aeconnect.io/blog/susar-reporting-ind-sponsors/">SUSAR reporting</a> page is the three tests: serious, unexpected, and suspected.</p>
+
+  <h3>FDA 21 CFR 312.32: suspected adverse reaction and reasonable possibility</h3>
+  <p>The US IND rule is more specific, and it is the requirement. 21 CFR 312.32(a) defines a suspected adverse reaction as any adverse event for which there is a reasonable possibility that the drug caused the adverse event. For IND safety reporting, reasonable possibility means there is evidence to suggest a causal relationship between the drug and the adverse event. A suspected adverse reaction implies a lesser degree of certainty about causality than an adverse reaction, which means any adverse event caused by a drug. An adverse event, by contrast, is any untoward medical occurrence associated with the use of a drug in humans, whether or not considered drug related.</p>
+  <p>Paragraph (c)(1)(i) then draws the reporting line. The sponsor must report any suspected adverse reaction that is both serious and unexpected. The sponsor must report an adverse event as a suspected adverse reaction only if there is evidence to suggest a causal relationship between the drug and the adverse event. The regulation gives examples of that evidence: a single occurrence of an event that is uncommon and known to be strongly associated with drug exposure, such as angioedema, hepatic injury, or Stevens-Johnson syndrome; one or more occurrences of an event that is not commonly associated with drug exposure but is otherwise uncommon in the population exposed to the drug, such as tendon rupture; and an aggregate analysis of specific events observed in a clinical trial that indicates those events occur more frequently in the drug treatment group than in a concurrent or historical control group.</p>
+  <p>Paragraph (b) is the review duty under that judgment. The sponsor must promptly review all information relevant to the safety of the drug from foreign or domestic sources. Paragraph (e) is the disclaimer that belongs next to every causality sentence in a safety report. A safety report submitted under this part does not necessarily reflect a conclusion by the sponsor or FDA that the report constitutes an admission that the drug caused or contributed to an adverse event. A sponsor need not admit, and may deny, that the report is such an admission. Reporting a suspected adverse reaction is not a confession of cause. It is a statement that the evidence meets the reasonable possibility standard.</p>
+
+  <h3>Sponsor causality and investigator causality are both kept</h3>
+  <p>ICH E2A lets either the reporting health care professional or the sponsor qualify the case. The US IND regulation does not. Under 21 CFR 312.32, the sponsor is responsible for the IND safety report determination. The <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/sponsor-responsibilities-safety-reporting-requirements-and-safety-assessment-ind-and">FDA guidance for industry</a> on sponsor responsibilities for safety reporting, issued 15 December 2025, says FDA considers the reasonable possibility standard consistent with ICH E2A, and then notes the difference: ICH E2A recommends reporting if either the investigator or the sponsor finds a reasonable suspected causal relationship, while under 312.32 the sponsor makes that judgment. The guidance is not binding. The regulation is the requirement.</p>
+  <p>The investigator still has a causality duty. <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-312/subpart-D/section-312.64">21 CFR 312.64(b)</a> requires the investigator to report immediately to the sponsor any serious adverse event, whether or not considered drug related, and to include an assessment of whether there is a reasonable possibility that the drug caused the event. Intake should keep the investigator opinion and the sponsor opinion as two fields. A site email that says unrelated is the investigator assessment. It is not, by itself, the sponsor determination. If the sponsor later disagrees, both opinions stay on the case. Overwriting the investigator line with the sponsor line erases the source the regulation asked the investigator to send.</p>
+
+  <h3>Spontaneous reports imply causality. Solicited reports need an assessment</h3>
+  <p><a href="https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-good-pharmacovigilance-practices-gvp-module-vi-collection-management-submission-reports-suspected-adverse-reactions-medicinal-products-rev-2_en.pdf">EU GVP Module VI (Rev 2)</a>, section VI.A.1.1, follows ICH E2A: an adverse reaction implies at least a reasonable possibility of a causal relationship. For regulatory reporting, if an event is spontaneously reported, even if the relationship is unknown or unstated, it meets the definition of an adverse reaction. All spontaneous reports notified by healthcare professionals or consumers are considered suspected adverse reactions, because they convey the suspicions of the primary sources, unless the reporters specifically state that they believe the events to be unrelated or that a causal relationship can be excluded.</p>
+  <p>Section VI.B.1.2 is the other gate. Solicited reports come from organised data collection systems, including clinical trials, non interventional studies, registries, patient support and disease management programmes, and surveys. They are not spontaneous. For submission as individual case safety reports they are classified as study reports, and they need an appropriate causality assessment to consider whether they refer to suspected adverse reactions and therefore meet the minimum validation criteria. Section VI.C.1.2 says a method of causality assessment should be applied, and it names the WHO-UMC system as an example. An adverse event is classified as an adverse reaction if there is at least a reasonable possibility of causal relationship with the product. Where the primary source opinion is missing, the marketing authorisation holder exercises its own judgment.</p>
+  <p>GVP section VI.B.2 also stops a later disagreement from quietly deleting the first opinion. A valid consumer report is not downgraded to a non related adverse event if a contacted healthcare professional later disagrees with the consumer suspicion. Both opinions are recorded. A solicited report of a suspected adverse reaction is not downgraded when the company disagrees with the reasonable possibility expressed by the primary source. Both opinions are recorded, in the narrative or in the structured E2B fields. A spontaneous postmarketing case can therefore be valid with causality unstated. A trial SAE cannot skip the assessment. Drug safety has to know which kind of report arrived before it decides whether implied causality is enough.</p>
+
+  <aside class="lead-cta">
+    <h2>Start a 14 day trial, or book a demo</h2>
+    <p>AE Connect is a reporter facing adverse event electronic form for patients, HCPs and caregivers, which the company configures easily without IT or code. AI triage drafts seriousness, a MedDRA suggestion, WHO-UMC causality, expectedness, and a reporting clock. A reviewer accepts or overrides every field. Works alongside safety databases such as Argus, LifeSphere and Veeva Vault Safety through standard E2B(R3) files. Teams without a safety database can also keep cases and E2B(R3) files in AE Connect.</p>
+    <p class="actions"><a class="btn" href="https://app.aeconnect.io/register">Start a 14 day trial</a> <a class="btn btn-ghost" href="https://aeconnect.io/demo/">Book a demo</a></p>
+  </aside>
+
+  <h2>WHO-UMC causality: six categories, and the evidence each one needs</h2>
+  <p>The <a href="https://www.who.int/publications/m/item/WHO-causality-assessment">WHO-UMC standardised case causality assessment</a> was developed with the national centres in the Programme for International Drug Monitoring. It is a practical tool for case reports. It combines the clinical and pharmacological aspects of the history with the quality of the documentation. The WHO-UMC note is explicit about the limits. The system can decrease disagreement between assessors and classify relationship likelihood. It cannot give an accurate quantitative measure of likelihood, distinguish a valid case from an invalid one, or prove the connection between drug and event. Previous knowledge and statistical chance play a smaller role, because pharmacovigilance is looking for unknown and unexpected reactions. Individual judgments may still differ. The categories are guidance for the arguments that should be used to choose one term over another. All points for a category should be reasonably complied with.</p>
+  <table>
+    <thead>
+      <tr><th>WHO-UMC category</th><th>What the case has to show</th><th>What intake must have captured</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Certain</td>
+        <td>Plausible time relationship to drug intake. Cannot be explained by disease or other drugs. Response to withdrawal is plausible. The event is definitive pharmacologically or phenomenologically. Rechallenge is satisfactory, if necessary.</td>
+        <td>Start date, onset date, stop date, dechallenge outcome, concomitant drugs, medical history, and rechallenge outcome when re exposure happened. Certain is rare. Most events can never qualify, even after a positive rechallenge, because they are not a recognised pharmacological phenomenon.</td>
+      </tr>
+      <tr>
+        <td>Probable / Likely</td>
+        <td>Reasonable time relationship. Unlikely to be attributed to disease or other drugs. Response to withdrawal is clinically reasonable. Rechallenge is not required.</td>
+        <td>The same dates, plus a dechallenge that a clinician can read as reasonable, and enough history and concomitant drugs to treat other causes as unlikely.</td>
+      </tr>
+      <tr>
+        <td>Possible</td>
+        <td>Reasonable time relationship. Could also be explained by disease or other drugs. Information on drug withdrawal may be lacking or unclear.</td>
+        <td>At least the start and onset dates. Missing dechallenge, or a competing cause that is equally likely, keeps the case here even when the timing fits.</td>
+      </tr>
+      <tr>
+        <td>Unlikely</td>
+        <td>A time to drug intake that makes a relationship improbable, though not impossible. Disease or other drugs provide plausible explanations.</td>
+        <td>Dates that show the event started before the drug, or long after a plausible window, plus the alternative cause. Unlikely is not the same as unrelated written without dates.</td>
+      </tr>
+      <tr>
+        <td>Conditional / Unclassified</td>
+        <td>An event or laboratory abnormality. More data are needed for a proper assessment, or additional data are already under examination.</td>
+        <td>A record that the missing facts were asked for. This is the honest category while follow up is open. It is not a final medical opinion.</td>
+      </tr>
+      <tr>
+        <td>Unassessable / Unclassifiable</td>
+        <td>A report suggesting an adverse reaction. It cannot be judged because information is insufficient or contradictory. The data cannot be supplemented or verified.</td>
+        <td>A record of the failed attempts to get the missing facts. Contradictory dates, or a source that cannot be reached, belong here rather than in a guessed Possible.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>The WHO-UMC note walks the usual path. Most case reports sit at Possible or Probable. The assessor starts with one of those, tests the criteria against the case, and moves one step higher or lower. Certain needs a plausible interval, not merely a reasonable one, and a dechallenge that is a positive pharmacological or pathological argument, not merely a clinically reasonable course. Probable does not require rechallenge. Possible is the category when another explanation is equally likely, or when nobody knows what happened after the drug was stopped. Conditional / Unclassified is preliminary: more data are needed, and they are being sought. Unassessable / Unclassifiable is the verdict when the information is incomplete or contradictory and cannot be complemented or verified.</p>
+  <p>That distinction matters for reporting. A WHO-UMC Possible case can still meet the ICH E2A and FDA reasonable possibility standard, because Possible means a causal relationship has not been ruled out. A WHO-UMC Unlikely case is the usual place where a sponsor may conclude that the evidence does not suggest a causal relationship. Conditional and Unassessable are not silent no votes. They are statements that the case cannot yet be judged, and 21 CFR 312.32(d) still requires the sponsor to investigate promptly. <a href="https://aeconnect.io/solutions/susar-triage/">SUSAR triage</a> is the screen where seriousness, expectedness, and that causality draft sit together. A person still accepts or overrides the draft.</p>
+
+  <h2>The intake fields that make causality assessable on Day 0</h2>
+  <p>A reviewer can apply WHO-UMC causality only if the first record holds the facts the categories use. The fields below are the ones email intake most often drops. They are also the fields that later fill the E2B(R3) case. <a href="https://aeconnect.io/solutions/pv-case-intake/">PV case intake</a> is the form those fields belong on. Unknown is allowed. A blank that nobody noticed is not.</p>
+  <table>
+    <thead>
+      <tr><th>Intake field</th><th>Why causality needs it</th><th>E2B(R3) element</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Suspect product name, start date, stop date, and dose</td>
+        <td>The time relationship starts here. A product named without a start date cannot support Certain, Probable, or Possible.</td>
+        <td>G.k.2.2 medicinal product name as reported. G.k.4.r.4 date of start of drug. G.k.4.r.5 date of last administration. Dose sits in the G.k.4.r dosage block.</td>
+      </tr>
+      <tr>
+        <td>Event onset and resolution dates</td>
+        <td>Onset after the start, and resolution after withdrawal, are the sequence WHO-UMC reads. Onset before the first dose is the usual path to Unlikely.</td>
+        <td>E.i.4 date of start of reaction or event. E.i.5 date of end of reaction or event.</td>
+      </tr>
+      <tr>
+        <td>Action taken with the drug, and dechallenge outcome</td>
+        <td>Probable needs a clinically reasonable response to withdrawal. Certain needs a plausible one. If withdrawal information is lacking, Possible is often the highest category the case can support.</td>
+        <td>G.k.8 action taken with drug. Drug withdrawn, taken with the outcome of the reaction, describes the dechallenge. Outcome of the reaction is E.i.7.</td>
+      </tr>
+      <tr>
+        <td>Rechallenge and its outcome</td>
+        <td>Certain asks for a satisfactory rechallenge if necessary. Rechallenge is rarely done, and it is rarely ethical to do for the sake of the form. If it happened, the outcome has to be written down.</td>
+        <td>G.k.9.i.4 did reaction recur on re administration. The guide says this element should not be coded if it was not reported whether a rechallenge was done.</td>
+      </tr>
+      <tr>
+        <td>Concomitant medications</td>
+        <td>Other drugs are the alternative causes that separate Certain and Probable from Possible, and that can make a case Unlikely.</td>
+        <td>Each concomitant product is a G.k drug with characterisation of role as concomitant, with its own start and stop dates where known.</td>
+      </tr>
+      <tr>
+        <td>Relevant medical history</td>
+        <td>Disease is the other alternative cause. Without history, the reviewer cannot say the event cannot be explained by disease, or that disease is a plausible explanation.</td>
+        <td>D.7 relevant medical history and concurrent conditions, not including the reaction or event.</td>
+      </tr>
+      <tr>
+        <td>Reporter causality opinion</td>
+        <td>The investigator, physician, or consumer opinion is a source assessment. For a spontaneous report it is also the suspicion that makes the report a suspected adverse reaction, unless the reporter excluded causality.</td>
+        <td>G.k.9.i.2.r with source such as Reporter, method, and result. Reporter comments can also sit in H.2.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>ICH E2B(R3) does not force WHO-UMC words into the file. The drug reaction matrix G.k.9.i transmits the degree of suspected relatedness of each suspect drug to each reaction. The repeating assessment G.k.9.i.2.r has three free text parts: G.k.9.i.2.r.1 source of assessment, G.k.9.i.2.r.2 method of assessment, and G.k.9.i.2.r.3 result of assessment. The implementation guide says those subsections do not call for a standardised methodology or vocabulary. A company can write WHO-UMC as the method and Probable as the result. It can also write global introspection, or an algorithm. What the file cannot invent is a source, a method, and a result that intake never collected.</p>
+  <p>The same guide records the spontaneous rule. For reporting, there is an implied suspicion of causality for spontaneous reports. If an event is spontaneously reported and the relationship is unstated, that implies a suspected causal relationship. Data elements G.k.9.i.1 through G.k.9.i.2.r.3 should then be left blank unless local regulation requires otherwise. The company assessment can still be captured in those elements, and sender comments in H.4 can elaborate the company position. GVP Module VI section VI.C.6.2.2.4 points EU ICSRs at the same matrix, and says relatedness can be expressed for multiple sources and multiple methods. <a href="https://aeconnect.io/blog/e2b-r3-icsr-submissions/">E2B(R3) ICSR submissions</a> are the message. The message carries the assessment. It does not create the dates the assessment needed.</p>
+  <p>A small team can check a new case this week without a new system.</p>
+  <ol>
+    <li>Write whether the report is spontaneous or solicited. Implied causality and a required assessment are different gates.</li>
+    <li>Save the suspect product start, stop, and dose, and the event onset and resolution, even if some of those dates are unknown.</li>
+    <li>Save the action taken with the drug, what happened after withdrawal, and whether the drug was given again.</li>
+    <li>Save concomitant medications and relevant medical history, or mark them unknown and start follow up.</li>
+    <li>Save the reporter causality opinion as its own field. Do not replace it with the company opinion.</li>
+    <li>A person selects the WHO-UMC category, or records that the case is Conditional or Unassessable. A draft is not that selection until the reviewer accepts or overrides it.</li>
+  </ol>
+
+  <h2>Structured e form intake, AI triage, and a human review</h2>
+  <p>An electronic intake form does not decide causality. It makes the facts causality uses hard to skip. Required or prompted fields for start and stop dates, onset, action taken, dechallenge, concomitant drugs, history, and reporter opinion show which fact is still blank, so a thin case is saved as thin instead of looking complete. A separate field for the reporter opinion stops a later company call from erasing what the investigator wrote. The person who reviews the case can see the time course and the missing dechallenge on one record.</p>
+  <p><a href="https://aeconnect.io/blog/ai-pharmacovigilance-case-processing/">AI pharmacovigilance case processing</a> can draft seriousness, a suggested MedDRA preferred term and system organ class, WHO-UMC causality, expectedness, whether regulatory reporting looks required, and a reporting timeline, each with a short rationale. That draft is decision support. A reviewer accepts or overrides every field. The draft does not determine that an IND case qualifies under 21 CFR 312.32(c)(1), it does not decide that a marketed case is unexpected against the current labeling, and it does not send the file to a regulator. Expectedness is a suggestion to check against the current company core data sheet or the investigator brochure. AE Connect does not author or version the CCDS. The company still owns the written procedure.</p>
+  <p>AE Connect is a reporter facing adverse event electronic form for patients, HCPs and caregivers, which the company configures easily without IT or code. A safety person can also paste a narrative or upload a PDF, Word file, text, email, CSV, or image. Parsing runs in the browser. Your team loads the E2B(R3) file and the case PDF into <a href="https://aeconnect.io/integrations/oracle-argus/">Oracle Argus</a>, ArisGlobal LifeSphere, or Veeva Vault Safety, which remain the system of record. The <a href="https://aeconnect.io/integrations/">integrations</a> page is that handoff. Teams without one of those safety databases can keep the case in AE Connect. That is the smaller, lower cost safety database for a full individual case safety report and an E2B(R3) file. AE Connect is 21 CFR Part 11 validated. Validated by QORO for its intended use. Validation summary available on request. Product names belong to their owners. A 14 day sandbox starts with your name, a company email, a password, your company name, and your role. After you verify the email, you are the admin of a new organization. The sandbox has unlimited cases. Annual plans are Starter, Growth, and Scale. This page does not list prices. Questions go to <a href="mailto:info@qfsnow.com">info@qfsnow.com</a>.</p>
+  <p>The handoff is only as clean as the intake. If start dates, dechallenge, concomitant drugs, history, and reporter causality arrived as structured fields, the person who prepares the E2B(R3) file can fill G.k.4.r, G.k.8, G.k.9.i.4, D.7, and G.k.9.i.2.r without reconstructing a thread. If those facts lived only in a sentence such as the investigator thinks it is unrelated, the safety database inherits a causality result with no method, no dates, and no alternative causes. Argus, LifeSphere, and Vault Safety can store a company assessment. They cannot recover a dechallenge nobody asked about on Day 0.</p>
+
+  <div class="cta">
+    <h2>Open a case with the causality fields on it</h2>
+    <p>Paste the email or upload the note. A company email starts a 14 day sandbox trial. You accept or override every field, including WHO-UMC causality. Questions go to <a href="mailto:info@qfsnow.com">info@qfsnow.com</a>.</p>
+    <p><a class="btn" href="https://app.aeconnect.io/register">Start a 14 day trial</a> <a class="btn" href="https://aeconnect.io/demo/">Book a demo</a></p>
+  </div>
+
+  <section class="faq">
+    <h2>FAQ</h2>
+    <h3>What is causality assessment in pharmacovigilance?</h3>
+    <p>Causality assessment in pharmacovigilance is the medical judgment of whether a medicinal product caused an adverse event. ICH E2A treats a causal relationship as at least a reasonable possibility when the relationship cannot be ruled out. FDA 21 CFR 312.32 uses the same idea for a suspected adverse reaction: reasonable possibility means there is evidence to suggest a causal relationship. WHO-UMC causality is a separate, more detailed scale. It classifies the same facts as Certain, Probable/Likely, Possible, Unlikely, Conditional/Unclassified, or Unassessable/Unclassifiable. The assessment does not prove the connection. It records the judgment so a reviewer can defend it.</p>
+    <h3>Does a spontaneous report need a WHO-UMC causality category before it is valid?</h3>
+    <p>No. EU GVP Module VI section VI.A.1.1 says that if an event is spontaneously reported, even if the relationship is unknown or unstated, it meets the definition of an adverse reaction, unless the reporter specifically states that the event is unrelated or that a causal relationship can be excluded. ICH E2A says the same for marketed drugs: spontaneous reports usually imply causality. WHO-UMC causality is still useful for the medical review. It is not the gate that makes a spontaneous case valid. A solicited report from a clinical trial, a registry, or a patient support program is different. GVP section VI.B.1.2 requires an appropriate causality assessment before that report is treated as a suspected adverse reaction.</p>
+    <h3>Who decides causality for an IND safety report, the investigator or the sponsor?</h3>
+    <p>Under 21 CFR 312.32, the sponsor decides. The sponsor reports an adverse event as a suspected adverse reaction only if there is evidence to suggest a causal relationship. 21 CFR 312.64(b) still requires the investigator to report every serious adverse event immediately, whether or not it is considered drug related, and to include an assessment of whether there is a reasonable possibility that the drug caused the event. ICH E2A says a case qualifies as an adverse drug reaction if either the reporting health care professional or the sponsor judges a reasonable suspected causal relationship. The FDA guidance for industry issued on 15 December 2025 notes that difference. The guidance is not binding. The regulation is the requirement. Keep both opinions on the case.</p>
+    <h3>Which intake fields make WHO-UMC causality assessable on Day 0?</h3>
+    <p>The reviewer needs the suspect product start and stop dates and the dose, the event onset and resolution dates, the action taken with the drug and the dechallenge outcome, whether the drug was given again and what happened, concomitant medications, relevant medical history, and the reporter causality opinion. Without those fields the case often lands as Possible, Conditional/Unclassified, or Unassessable/Unclassifiable, because the time relationship, the alternative causes, or the withdrawal information is missing. Follow up can fill the gaps later. The 7 day or 15 day reporting clock does not wait for that follow up.</p>
+    <h3>Where does causality sit in an E2B(R3) file?</h3>
+    <p>ICH E2B(R3) carries relatedness in the drug reaction matrix G.k.9.i. The repeating assessment is G.k.9.i.2.r, with source of assessment in G.k.9.i.2.r.1, method of assessment in G.k.9.i.2.r.2, and result of assessment in G.k.9.i.2.r.3. Those three elements are free text. The guide does not require a WHO-UMC vocabulary. Rechallenge sits in G.k.9.i.4. Action taken with the drug sits in G.k.8. For a spontaneous report where the relationship is unstated, the implementation guide says G.k.9.i.1 through G.k.9.i.2.r.3 should be left blank unless local regulation requires otherwise. The company assessment can still be written in those elements, and sender comments in H.4 can explain it.</p>
+  </section>
+
+  <div class="related">
+    <h2>Sources</h2>
+    <ol>
+      <li>21 CFR 312.32, IND safety reporting. Paragraphs (a), (b), (c)(1), (c)(1)(i), (c)(2), (d), and (e). <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-312/subpart-B/section-312.32">eCFR</a>.</li>
+      <li>21 CFR 312.64, Investigator reports. Paragraph (b). <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-312/subpart-D/section-312.64">eCFR</a>.</li>
+      <li>U.S. Food and Drug Administration. E2A Clinical Safety Data Management: Definitions and Standards for Expedited Reporting. Guidance for industry, March 1995. Final. <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e2a-clinical-safety-data-management-definitions-and-standards-expedited-reporting">FDA</a>. ICH Step 4 text, 27 October 1994. <a href="https://database.ich.org/sites/default/files/E2A_Guideline.pdf">ICH</a>.</li>
+      <li>U.S. Food and Drug Administration. Sponsor responsibilities for safety reporting requirements and safety assessment for IND and bioavailability and bioequivalence studies. Guidance for industry, 15 December 2025. Final. Not binding. <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/sponsor-responsibilities-safety-reporting-requirements-and-safety-assessment-ind-and">FDA</a>.</li>
+      <li>World Health Organization. The use of the WHO-UMC system for standardised case causality assessment. <a href="https://www.who.int/publications/m/item/WHO-causality-assessment">WHO</a>. Categories and criteria: <a href="https://www.who.int/docs/default-source/medicines/pharmacovigilance/whocausality-assessment.pdf">WHO-UMC note</a>.</li>
+      <li>European Medicines Agency. Guideline on good pharmacovigilance practices (GVP) Module VI, collection, management and submission of reports of suspected adverse reactions to medicinal products (Rev 2), EMA/873138/2011 Rev 2. Sections VI.A.1.1, VI.B.1.2, VI.B.2, VI.C.1.2, and VI.C.6.2.2.4. <a href="https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-good-pharmacovigilance-practices-gvp-module-vi-collection-management-submission-reports-suspected-adverse-reactions-medicinal-products-rev-2_en.pdf">EMA</a>.</li>
+      <li>ICH E2B(R3) individual case safety report specification and implementation guide. Data elements D.7, E.i.4, E.i.5, G.k.2.2, G.k.4.r.4, G.k.4.r.5, G.k.8, G.k.9.i, G.k.9.i.2.r, G.k.9.i.4, H.2, and H.4. <a href="https://ich.org/guidelines-products/estri/ich-e2br3-implementation-guide-and-qa/">ICH</a>.</li>
+    </ol>
+    <h2>On this site</h2>
+    <ul>
+      <li><a href="https://aeconnect.io/solutions/pv-case-intake/">PV case intake</a></li>
+      <li><a href="https://aeconnect.io/solutions/susar-triage/">SUSAR triage</a></li>
+      <li><a href="https://aeconnect.io/integrations/oracle-argus/">Oracle Argus E2B(R3) files</a></li>
+      <li><a href="https://aeconnect.io/integrations/">Works with Argus, LifeSphere, and Vault Safety</a></li>
+      <li><a href="https://aeconnect.io/blog/day-zero-pharmacovigilance-reporting-clock/">Day 0 in pharmacovigilance</a></li>
+      <li><a href="https://aeconnect.io/blog/susar-reporting-ind-sponsors/">SUSAR reporting for IND sponsors</a></li>
+      <li><a href="https://aeconnect.io/blog/follow-up-reports-missing-information/">Follow up reports and missing information</a></li>
+      <li><a href="https://aeconnect.io/blog/ai-pharmacovigilance-case-processing/">AI pharmacovigilance case processing</a></li>
+      <li><a href="https://aeconnect.io/blog/e2b-r3-icsr-submissions/">E2B(R3) ICSR submissions</a></li>
+      <li><a href="https://aeconnect.io/demo/">Book a demo</a></li>
+      <li><a href="https://app.aeconnect.io/register">Start a 14 day trial</a></li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <span>© 2026 QORO Intelligence Inc.</span>
+  <span><a href="https://aeconnect.io/privacy/">Privacy</a> · <a href="https://aeconnect.io/terms/">Terms</a> · <a href="https://aeconnect.io/blog/">Blog</a> · <a href="mailto:info@qfsnow.com">info@qfsnow.com</a></span>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ab1964ff4f094aefa751d8207c50f059"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
