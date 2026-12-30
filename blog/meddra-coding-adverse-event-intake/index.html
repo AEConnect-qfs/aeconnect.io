@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedDRA coding in pharmacovigilance: verbatim terms, LLT and PT | AE Connect</title>
+  <meta name="description" content="MedDRA coding at adverse event intake. Verbatim terms, LLT and PT selection, ICH Points to Consider, E2B(R3) fields, SMQs, and what email intake loses." />
+  <meta name="author" content="QORO Team" />
+  <link rel="canonical" href="https://aeconnect.io/blog/meddra-coding-adverse-event-intake/" />
+  <meta property="og:title" content="MedDRA coding in pharmacovigilance: verbatim terms, LLT and PT selection, and what intake must capture" />
+  <meta property="og:description" content="MedDRA coding at adverse event intake. Verbatim terms, LLT and PT selection, ICH Points to Consider, E2B(R3) fields, SMQs, and what email intake loses." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://aeconnect.io/blog/meddra-coding-adverse-event-intake/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MedDRA coding in pharmacovigilance: verbatim terms, LLT and PT | AE Connect" />
+  <meta name="twitter:description" content="MedDRA coding at adverse event intake. Verbatim terms, LLT and PT selection, ICH Points to Consider, E2B(R3) fields, SMQs, and what email intake loses." />
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "MedDRA coding in pharmacovigilance: verbatim terms, LLT and PT selection, and what intake must capture",
+  "description": "MedDRA coding at adverse event intake. Verbatim terms, LLT and PT selection, ICH Points to Consider, E2B(R3) fields, SMQs, and what email intake loses.",
+  "url": "https://aeconnect.io/blog/meddra-coding-adverse-event-intake/",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "author": {"@type": "Organization", "name": "QORO Intelligence Inc.", "url": "https://aeconnect.io/"},
+  "publisher": {"@type": "Organization", "name": "QORO Intelligence Inc.", "url": "https://aeconnect.io/", "logo": {"@type": "ImageObject", "url": "https://aeconnect.io/brand/logo/logo-horizontal-light.png"}},
+  "image": "https://aeconnect.io/brand/og/default.png",
+  "mainEntityOfPage": "https://aeconnect.io/blog/meddra-coding-adverse-event-intake/"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is MedDRA, and who maintains it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MedDRA is the Medical Dictionary for Regulatory Activities. ICH developed it in the late 1990s and launched the terminology in 1999 as ICH M1. It is a standardised medical terminology for sharing regulatory information on human medical products. The MedDRA Maintenance and Support Services Organization, the MSSO, maintains, distributes, and supports MedDRA under the ICH MedDRA Steering Committee. The hierarchy has five levels: System Organ Class, High Level Group Term, High Level Term, Preferred Term, and Lowest Level Term. ICH states that MedDRA is updated twice per year. English releases are issued on 1 March (the X.0 release) and 1 September (the X.1 release)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why must the reporter's verbatim term be kept exactly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MedDRA Term Selection: Points to Consider says the Lowest Level Term that most accurately reflects the reported verbatim information should be selected, and that a single letter difference in the verbatim text can change the term. The same document says all information relevant for term selection, including contextual information, needs to be available to coders, autoencoding systems, and reviewers. ICH E2B(R3) stores the original reporter words in E.i.1.1a, and the MedDRA LLT code in E.i.2.1b. If intake rewrites the reporter's words, the coder is no longer coding the report that arrived."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should a coder select the LLT or the PT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Select a current Lowest Level Term. Points to Consider section 2.4 says always select a Lowest Level Term, and section 2.5 says non current LLTs should not be used. Each LLT is linked to only one Preferred Term, so the PT, HLT, HLGT, and SOC follow from that LLT. Section 2.9 says to check the hierarchy above the LLT so the placement still reflects the reported term. EU GVP Module VI says MedDRA should be used at the LLT level in ICSRs. ICH E2B(R3) E.i.2.1b captures the MedDRA LLT most closely corresponding to the reaction as reported."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does MedDRA appear in an E2B(R3) ICSR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For each reaction or event, E.i.1.1a holds the reporter's words in the native language, E.i.1.2 holds an English translation for international transmission, E.i.2.1a holds the MedDRA version, and E.i.2.1b holds the MedDRA LLT code. The implementation guide requires E.i.2.1a and E.i.2.1b, and it allows only one MedDRA version per ICSR. Other MedDRA coded elements include medical history, indication, cause of death, test name, and the sender's diagnosis. FDA's regional E2B(R3) guide says to use the LLT and to record the LLT as the MedDRA numeric code rather than the LLT name, when possible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should intake capture so a coder can select the right LLT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep the reporter's verbatim words for every event, the language of those words, onset and resolution dates, whether a diagnosis was stated or only signs and symptoms, whether a diagnosis is provisional, age and sex when they change the term, and the surrounding context such as a procedure, a medication error, or a product quality issue. Points to Consider section 2.1 says clarification should be obtained for data that are ambiguous, confusing, or unintelligible. Follow up can ask for that clarification. It cannot restore a verbatim sentence that intake never saved."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --navy:#F3F5F4; --teal:#4A6FA5; --slate:#5E6873; --light:#14202C; --white:#14202C; --border:#D5DBE0; }
+    body { font-family: var(--ae-font-body); background: var(--navy); color: var(--light); line-height: 1.7; }
+    a { color: var(--teal); }
+    nav { display:flex; justify-content:space-between; align-items:center; height:64px; padding:0 32px; border-bottom:1px solid var(--border); }
+    .nav-logo { color: var(--white); font-weight:700; text-decoration:none; font-size:18px; }
+    .nav-links { display:flex; gap:22px; list-style:none; }
+    .nav-links a { color: var(--slate); text-decoration:none; font-size:13px; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+    .crumb { color: var(--slate); font-size: 13px; margin-bottom: 18px; }
+    .crumb a { color: var(--slate); }
+    h1 { color: var(--white); font-size: clamp(30px, 4vw, 42px); line-height: 1.15; letter-spacing: -0.4px; margin-bottom: 12px; }
+    .by { color: var(--slate); margin-bottom: 22px; font-size: 14px; }
+    h2 { color: var(--white); font-size: 24px; margin: 28px 0 8px; }
+    h3 { color: var(--white); font-size: 18px; margin: 18px 0 6px; }
+    p, li { margin-bottom: 12px; }
+    ul, ol { padding-left: 1.2em; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 15px; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+    @media (max-width: 800px) { table { display: block; overflow-x: auto; } }
+    th { color: var(--white); }
+    .related, .faq { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); }
+    .cta { margin-top: 28px; padding: 18px 18px 6px; border: 1px solid rgba(74,111,165,0.35); border-radius: 12px; background: rgba(74,111,165,0.06); }
+    .cta h2 { margin-top: 0; }
+    .btn { display: inline-block; background: var(--teal); color: var(--navy); font-weight: 700; text-decoration: none; padding: 10px 16px; border-radius: 8px; }
+    footer { border-top: 1px solid var(--border); padding: 22px 32px 32px; color: var(--slate); font-size: 13px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    footer a { color: var(--light); }
+    @media (max-width: 800px) { .nav-links { display:none; } }
+    .lead-cta { margin: 28px 0; padding: 18px 18px 8px; border: 1px solid rgba(74,111,165,0.35); border-radius: 12px; background: rgba(74,111,165,0.06); }
+    .lead-cta h2 { margin-top: 0; }
+    .lead-cta .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .lead-cta .btn { display: inline-block; background: var(--teal, #4A6FA5); color: var(--navy, #F3F5F4); font-weight: 700; text-decoration: none; padding: 10px 16px; border-radius: 8px; }
+    .lead-cta .btn-ghost { background: transparent; color: var(--white, #14202C); border: 1px solid #5E6873; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aeconnect.io/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://aeconnect.io/blog/"},
+      {"@type": "ListItem", "position": 3, "name": "MedDRA coding in pharmacovigilance: verbatim terms, LLT and PT selection, and what intake must capture", "item": "https://aeconnect.io/blog/meddra-coding-adverse-event-intake/"}
+    ]
+  }
+  </script>
+  <meta name="theme-color" content="#F3F5F4">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icons/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/app-icon-180.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:image" content="https://aeconnect.io/brand/og/default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="MedDRA coding in pharmacovigilance: verbatim terms, LLT and PT | AE Connect">
+  <meta name="twitter:image" content="https://aeconnect.io/brand/og/default.png">
+  <link rel="stylesheet" href="/assets/tokens.css">
+  <link rel="stylesheet" href="/assets/brand.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="https://aeconnect.io/"><img class="brand-logo" src="/brand/logo/logo-horizontal-light.svg" alt="AE Connect" width="143" height="32"></a>
+  <ul class="nav-links">
+    <li><a href="https://aeconnect.io/product/">Product</a></li>
+    <li><a href="https://aeconnect.io/features/">Features</a></li>
+    <li><a href="https://aeconnect.io/blog/">Blog</a></li>
+    <li><a href="https://aeconnect.io/contact/">Contact</a></li>
+    <li><a href="https://aeconnect.io/app/">Workspace</a></li>
+    <li><a href="https://aeconnect.io/demo/">Demo</a></li>
+    <li><a href="https://aeconnect.io/learn/">Learn</a></li>
+    <li><a href="https://aeconnect.io/pipeline/">Pipeline</a></li>
+    <li><a href="https://aeconnect.io/resources/ae-intake-checklist/">Checklist</a></li>
+  </ul>
+</nav>
+<header class="brand-hero">
+  <p class="crumb"><a href="https://aeconnect.io/">Home</a> / <a href="https://aeconnect.io/blog/">Blog</a> / MedDRA</p>
+  <h1>MedDRA coding in pharmacovigilance: verbatim terms, LLT and PT selection, and what intake must capture</h1>
+  <p class="by">QORO Team · 30 December 2026 · about 18 minutes</p>
+</header>
+<main>
+  <p>A caregiver emails drug safety on Monday. The message says the patient had lip sores after the first week of the study drug, that the investigator thinks it may be a cold sore, and that the onset was "sometime last week." Someone in the shared inbox shortens the note to "oral herpes" before the case is opened. The coder then selects a Lowest Level Term for herpes, the Preferred Term follows, and the individual case safety report leaves the building with a diagnosis the reporter never confirmed. MedDRA coding in pharmacovigilance starts earlier than the coding screen. It starts when PV case intake keeps, or loses, the reporter's verbatim words, the onset date, and the context a coder needs. Biotechs that rely on email intake miss that information, and they put patient safety and compliance at risk.</p>
+  <p>This page is for small biotech safety leads, medical monitors, and clinical or PV teams who still take AE and SAE reports through a mailbox. It covers what MedDRA is, why the verbatim term has to stay intact, how ICH term selection works, how MedDRA sits in an E2B(R3) ICSR, how SMQs use those codes later, and what a structured intake form has to capture. <a href="https://aeconnect.io/blog/icsr-intake/">ICSR intake</a> is the valid case. This page is the event term inside that case.</p>
+
+  <h2>MedDRA is the ICH terminology, maintained by the MSSO</h2>
+  <p><a href="https://ich.org/guidelines-products/meddra/">ICH</a> developed MedDRA, the Medical Dictionary for Regulatory Activities, in the 1990s. The <a href="https://ich.org/guidelines/m1/">ICH M1</a> guideline was adopted on 1 January 1999, and the terminology was launched that year. ICH describes MedDRA as a rich and highly specific standardised medical terminology that facilitates sharing of regulatory information internationally for medical products used by humans, including pharmaceuticals, vaccines, and drug device combination products. It is used for registration, documentation, and safety monitoring before and after a product is authorised. ICH also states that MedDRA is updated twice per year, currently in 29 languages.</p>
+  <p>The <a href="https://www.meddra.org/about-meddra/organisation/msso">MedDRA Maintenance and Support Services Organization</a> (MSSO) maintains, distributes, and supports MedDRA under the oversight of the ICH MedDRA Steering Committee. Organisations headquartered in Japan work with the Japanese Maintenance Organization. Users can submit change requests. The MSSO reviews them. English MedDRA is released on 1 March as the X.0 version and on 1 September as the X.1 version. The March release can include complex changes above the Preferred Term. The September release is the simple change release at Preferred Term and Lowest Level Term. Supported translations follow on 15 March and 15 September. A company that codes against last year's files is not using the current terminology the MSSO distributed.</p>
+  <p>The <a href="https://www.meddra.org/how-to-use/basics/hierarchy">MedDRA hierarchy</a> has five levels, from the most specific to the most general.</p>
+  <table>
+    <thead>
+      <tr><th>Level</th><th>What it is</th><th>What intake and coding use it for</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Lowest Level Term (LLT)</td>
+        <td>The most specific level. LLTs parallel how information is reported in practice, including synonyms and lexical variants. Each LLT links to only one Preferred Term.</td>
+        <td>This is the term a coder selects, and the code an E2B(R3) ICSR carries for the reaction or event.</td>
+      </tr>
+      <tr>
+        <td>Preferred Term (PT)</td>
+        <td>A distinct descriptor for a single medical concept: a symptom, sign, disease, indication, investigation, procedure, or medical, social, or family history characteristic. Each PT has at least one LLT.</td>
+        <td>Analysis, listings, and SMQs usually work at PT. The PT is not typed in by hand. It follows the LLT.</td>
+      </tr>
+      <tr>
+        <td>High Level Term (HLT)</td>
+        <td>Related Preferred Terms grouped by anatomy, pathology, physiology, aetiology, or function.</td>
+        <td>A coder checks this level, and the levels above it, to confirm the LLT sits in the right medical neighbourhood.</td>
+      </tr>
+      <tr>
+        <td>High Level Group Term (HLGT)</td>
+        <td>Related High Level Terms grouped the same way.</td>
+        <td>Used in retrieval and in the hierarchy check. Not a coding target for an ICSR event.</td>
+      </tr>
+      <tr>
+        <td>System Organ Class (SOC)</td>
+        <td>The most general level. Groupings by aetiology, manifestation site, or purpose, plus a SOC for product issues and a SOC for social circumstances.</td>
+        <td>Tabulations and review often present events by SOC. The primary SOC follows the Preferred Term. Users must not reassign it ad hoc.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>MedDRA Term Selection: Points to Consider, Release 4.26 (March 2026), section 2.3, is explicit: MedDRA is a standardised terminology with a pre defined hierarchy that should not be altered. If a term looks wrongly placed, the path is a change request to the MSSO, not a local edit. The current English Points to Consider documents are listed on the <a href="https://www.meddra.org/how-to-use/support-documentation/english?current=true">MSSO support documentation</a> page.</p>
+
+  <h2>The verbatim term is the report. The code is a later judgment</h2>
+  <p>The reporter does not send a MedDRA code. The reporter sends words. Those words may be a patient's phrase, a nurse's note, or a physician's diagnosis. <a href="https://aeconnect.io/blog/patient-hcp-ae-reporter-forms/">Patient and HCP reporter forms</a> exist so those words arrive with the rest of the case. Adverse event reporting still depends on keeping the original phrase, even after a coder has selected an LLT.</p>
+  <p><a href="https://admin.meddra.org/sites/default/files/guidance/file/001329_termselptc_r4_26_mar2026.pdf">MedDRA Term Selection: Points to Consider</a> (MTS:PTC), the ICH endorsed guide for MedDRA users, opens with that requirement. Users should be consistent in the assignment of terms to verbatim reports of symptoms, signs, diseases, and related concepts. Section 2.1 says the quality of the original reported information directly affects the quality of the data output, and that clarification should be obtained for data that are ambiguous, confusing, or unintelligible. Section 2.2 says that all information relevant for term selection, including contextual information, needs to be available, for example in the verbatim text, to coders, autoencoding systems, and reviewers. Age, sex, medication error, overdose, lack of effect, off label use, and product defects are named as situations where that context matters.</p>
+  <p>Section 2.4 gives the practical warning. A single letter difference in a reported verbatim text can change the meaning of the word and the term selected. The document's own example is ordinary: "lip sore" maps to LLT Lip sore (PT Lip pain), while "lip sores" maps to LLT Sores lip (PT Cheilitis). A mailbox that drops the final s has already changed the case. The same section says to select the LLT that most accurately reflects the reported verbatim information. Section 2.10 says no reported information should be excluded from term selection, and that a coder must not add information by selecting a diagnosis when only signs or symptoms were reported.</p>
+  <p>That is why rewriting the verbatim at intake is not a tidy up. It is a change to the source the coder is required to follow. A later reviewer, a partner, or a regulator who asks what the reporter actually said cannot recover a sentence that was replaced with a guessed Preferred Term. <a href="https://aeconnect.io/blog/follow-up-reports-missing-information/">Follow up reports</a> can add a clearer phrase. They do not put the first phrase back unless someone saved it.</p>
+
+  <h2>Term selection: current LLT, hierarchy check, no added diagnosis</h2>
+  <p>MTS:PTC is support documentation. It does not itself set regional reporting clocks. Organisations are encouraged to write coding guidelines consistent with it. Section 1.3 says the document does not cover every situation, and that medical judgment and common sense still apply. Section 2.7 says that if an exact match cannot be found, medical judgment should be used to represent the concept with an existing MedDRA term. Section 2.6 says not to invent a local term when MedDRA has none that fits. The path is a change request to the MSSO.</p>
+  <p>The working rules a small team can apply on every AE or SAE are these.</p>
+  <ul>
+    <li><strong>Always select a Lowest Level Term.</strong> Section 2.4. The LLT is the coding target. The Preferred Term is the single medical concept that LLT rolls up to.</li>
+    <li><strong>Select only current Lowest Level Terms.</strong> Section 2.5. Non current LLTs should not be used for term selection. A version upgrade can make yesterday's LLT non current, which is one reason the MedDRA version belongs on the case.</li>
+    <li><strong>Check the hierarchy.</strong> Section 2.9. Before accepting an LLT, look at the PT, HLT, HLGT, and SOC above it. If that path does not match the reported meaning, the LLT is the wrong choice even if the words look close.</li>
+    <li><strong>Select terms for all reported information, and do not add information.</strong> Section 2.10. Code every reported adverse reaction or adverse event, regardless of causal association. Also code device related events, product quality issues, medication errors, medical history, social history, investigations, and indications as appropriate. Do not drop a reported concept. Do not invent a diagnosis.</li>
+    <li><strong>Have a qualified person review the selection.</strong> Section 2.2. Term selection should be reviewed by a person with medical background or training who has also received MedDRA training. Human oversight is needed when an IT tool, including an autoencoder, proposes a term.</li>
+  </ul>
+  <p>The diagnosis rule is the one email intake most often breaks. Section 3.1 separates a definitive diagnosis from a provisional diagnosis. A provisional diagnosis may be described as suspicion of, probable, presumed, likely, rule out, questionable, or differential. For a single definitive diagnosis reported with its characteristic signs and symptoms, the preferred option is to select a term for the diagnosis only. Signs and symptoms that are not associated with that diagnosis are still coded. For a single provisional diagnosis reported with signs and symptoms, the preferred option is to select a term for the provisional diagnosis and terms for the reported signs and symptoms, because a provisional diagnosis may change while the signs and symptoms do not. A designation of preferred option does not limit the organisation to that option. The organisation should be consistent and should write the chosen option in its coding guidelines.</p>
+  <p>The Points to Consider example for added information is the one every intake clerk should know. Abdominal pain, increased serum amylase, and increased serum lipase are coded as those three concepts. Assigning pancreatitis is inappropriate, because the reporter did not report that diagnosis. An inbox note that "sounds like pancreatitis" is not a diagnosis. It is an interpretation. If the company later disagrees with a diagnosis the primary source did report, EU GVP Module VI section VI.C.6.2.2.3 allows an alternative diagnosis as the sender's diagnosis, with the reasoning in the sender's comment. That is a second coded opinion. It is not a licence to overwrite the reporter's words.</p>
+
+  <aside class="lead-cta">
+    <h2>Start a 14 day trial, or book a demo</h2>
+    <p>AE Connect is a reporter facing adverse event electronic form for patients, HCPs and caregivers, which the company configures easily without IT or code. AI triage drafts seriousness, a MedDRA suggestion, WHO-UMC causality, expectedness, and a reporting clock. A reviewer accepts or overrides every field. Works alongside safety databases such as Argus, LifeSphere and Veeva Vault Safety through standard E2B(R3) files. Teams without a safety database can also keep cases and E2B(R3) files in AE Connect.</p>
+    <p class="actions"><a class="btn" href="https://app.aeconnect.io/register">Start a 14 day trial</a> <a class="btn btn-ghost" href="https://aeconnect.io/demo/">Book a demo</a></p>
+  </aside>
+
+  <h2>E2B(R3) carries the verbatim, the LLT code, and one MedDRA version</h2>
+  <p>ICH E2B(R3) is the message standard for an ICSR. The <a href="https://ich.org/guidelines-products/estri/ich-e2br3-implementation-guide-and-qa/">ICH E2B(R3) implementation guide</a> requires at least one reaction or event on a valid ICSR, and it repeats a block for each event. The fields that matter for MedDRA coding at intake are these.</p>
+  <table>
+    <thead>
+      <tr><th>E2B(R3) element</th><th>What it holds</th><th>What intake must already have saved</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>E.i.1.1a Reaction / event as reported by the primary source in native language</td>
+        <td>The original reporter's words or short phrases. Optional. Free text. If the report arrived in a language other than English, the text stays in that language.</td>
+        <td>The verbatim string, unedited, for each event. A cleaned medical paraphrase is not this field.</td>
+      </tr>
+      <tr>
+        <td>E.i.1.1b Language</td>
+        <td>ISO 639-2 alpha-3 language code. Required if E.i.1.1a is populated.</td>
+        <td>The language the reporter used.</td>
+      </tr>
+      <tr>
+        <td>E.i.1.2 Reaction / event as reported for translation</td>
+        <td>The same reporter words, in English, for international transmission. Optional.</td>
+        <td>A translation that still reflects the reporter, kept beside the native verbatim rather than instead of it.</td>
+      </tr>
+      <tr>
+        <td>E.i.2.1a MedDRA version for reaction / event</td>
+        <td>The MedDRA version used for the code. Required. Only one MedDRA version is allowed per ICSR.</td>
+        <td>The version the coder, or the safety database, actually used. Mixing versions inside one case is not allowed.</td>
+      </tr>
+      <tr>
+        <td>E.i.2.1b Reaction / event (MedDRA code)</td>
+        <td>The MedDRA LLT most closely corresponding to the reaction as reported by the primary source. Required. Numeric code. If no MedDRA term can be found, clinical judgment selects the best approximation, with reference to the Points to Consider.</td>
+        <td>A current LLT chosen from the verbatim and the context, not a Preferred Term typed in place of the LLT.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>The same implementation guide uses MedDRA at LLT for other concepts as well: medical history, indication, reported and autopsy determined cause of death, test name, and the sender's diagnosis or reclassification. FDA's <a href="https://www.fda.gov/media/98536/download">regional E2B(R3) implementation guide</a> supports that approach. When possible, use the Lowest Level Term and record the LLT as the MedDRA numeric code rather than the LLT name. One ICSR uses one MedDRA version. Different ICSRs in one batch may use different versions. <a href="https://aeconnect.io/blog/e2b-r3-icsr-submissions/">E2B(R3) ICSR submissions</a> are the file. The file cannot invent a verbatim or a version that intake never stored.</p>
+  <p><a href="https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-good-pharmacovigilance-practices-gvp-module-vi-collection-management-submission-reports-suspected-adverse-reactions-medicinal-products-rev-2_en.pdf">EU GVP Module VI (Rev 2)</a> applies the same terminology rule in the EU. Stakeholders should use ICH M1 MedDRA at the Lowest Level Term in ICSRs, follow MSSO recommendations when switching to a new MedDRA version, and follow the latest MedDRA Term Selection: Points to Consider. Section VI.C.6.2.2.3 says the original reporter's words or short phrases used to describe the reactions are part of the information that should be provided. If a diagnosis is reported with characteristic signs and symptoms, the preferred option is to select a term for the diagnosis only and to MedDRA code it. If no diagnosis is provided, all reported signs and symptoms should be listed and MedDRA coded. In the United States, <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-314/subpart-B/section-314.80">21 CFR 314.80(f)(2)</a> requires the ICSR to include a description of the adverse drug experience and the adverse drug experience term or terms. From 1 October 2026, FDA requires postmarketing ICSRs sent through ESG NextGen to use E2B(R3). The MedDRA fields in that message are the ones in the table above.</p>
+  <p>Onset still belongs next to the term. E.i.4 is the date of start of the reaction or event. A verbatim without an onset date can still be coded. It cannot support the time course a causality review needs, and it cannot support a listing that sorts events by when they started. The <a href="https://aeconnect.io/blog/causality-assessment-pharmacovigilance/">causality assessment</a> page is that later judgment. Coding the event does not replace it. The <a href="https://aeconnect.io/blog/day-zero-pharmacovigilance-reporting-clock/">Day 0 reporting clock</a> does not wait for a perfect code either. The case still has to be coded from what arrived.</p>
+
+  <h2>SMQs retrieve coded cases. They do not repair a bad verbatim</h2>
+  <p><a href="https://www.meddra.org/how-to-use/tools/smqs">Standardised MedDRA Queries</a> (SMQs) are validated, standard sets of MedDRA terms used to support signal detection and monitoring. They represent safety topics of regulatory interest, such as SMQ Severe cutaneous adverse reactions and SMQ Anaphylactic reaction. Some SMQs are a simple set of Preferred Terms. Others are hierarchical. Many SMQs have narrow terms, which are highly likely to represent the condition, and broad terms, which retrieve more cases at the cost of specificity. A few SMQs are algorithmic, so case identification can improve when more than one PT from the SMQ is present on the same case. The MSSO maintains SMQs with each MedDRA release. The ICH M1 Points to Consider working group also maintains MedDRA Data Retrieval and Presentation: Points to Consider, which covers retrieval and the use of SMQs.</p>
+  <p>SMQs are a retrieval tool. They run on the codes already stored. If intake replaced "lip sores" with a guessed diagnosis, the SMQ will retrieve the guessed code, not the reporter's observation. Aggregate reports that tabulate events by Preferred Term or by SMQ inherit the same codes. The <a href="https://aeconnect.io/blog/aggregate-reports-psur-pbrer-dsur/">PSUR, PBRER, and DSUR</a> page is those periodic reports. AE Connect does not write them. The quality of the tables still depends on the verbatim and the LLT captured when the AE or SAE first arrived. Signal detection in Oracle Argus, ArisGlobal LifeSphere, or Veeva Vault Safety uses that coded case data. A safety database can run an SMQ. It cannot reconstruct a reporter sentence that never entered the case.</p>
+
+  <h2>Licensing is a subscription. Check the current MSSO terms</h2>
+  <p>MedDRA is not an open word list that a company may copy into a spreadsheet and treat as its own dictionary. Access is through a subscription. The <a href="https://www.meddra.org/subscription/subscription-type">MSSO subscription types</a> are Regulatory Authority, Non Profit / Non Commercial, Commercial, and System Developer. Commercial subscriptions are the path for pharmaceutical companies and CROs. Rates for commercial subscribers follow a sliding scale based on the parent company's annual revenue. Organisations headquartered in Japan subscribe through the JMO. The <a href="https://www.meddra.org/subscription/process">subscription process</a> and the current <a href="https://www.meddra.org/subscription-rates">subscription rates</a> are published by the MSSO. Those pages change. Check them rather than relying on a figure copied into a blog post. A special licence arrangement exists so some regulatory tools can give limited MedDRA access for reporting. That is an agency arrangement. It is not a substitute for the company's own coding subscription when the company codes in its safety database.</p>
+  <p>Coding in Oracle Argus, ArisGlobal LifeSphere, or Veeva Vault Safety uses the customer's MedDRA license. A suggested term on an intake draft is not that license, and it is not the coded ICSR. The reviewer still confirms the term against the company's MedDRA version and coding guidelines.</p>
+
+  <h2>Email intake loses the verbatim, the onset date, and the context</h2>
+  <p>The <a href="https://aeconnect.io/blog/drug-safety-inbox-small-biotech-reality/">drug safety inbox</a> is where many small teams still receive the first AE or SAE. Email is a poor coding source for ordinary reasons.</p>
+  <ul>
+    <li><strong>The verbatim is edited in the forward.</strong> A coordinator writes "rash" for "itchy red patches on both arms after the infusion." The coder never sees the reporter's phrase. E.i.1.1a then holds a summary, or it is left blank.</li>
+    <li><strong>Onset is a relative phrase.</strong> "Last week" and "after the second dose" are not dates. Without a follow up question at intake, E.i.4 stays empty, and the causality review starts late.</li>
+    <li><strong>Diagnosis and symptoms are collapsed.</strong> "Possible MI, chest pain, sweating" becomes "heart attack" in the subject line. The provisional diagnosis rule in Points to Consider section 3.1 cannot be applied, because the signs and the qualifier "possible" were dropped.</li>
+    <li><strong>Context is in an attachment nobody opened.</strong> Age, sex, a procedure the day before, a missed dose, or a product complaint can change the LLT. Points to Consider section 2.2 says that context has to be available to the coder.</li>
+    <li><strong>The language of the report is lost.</strong> A native language verbatim that is translated in the inbox, with the original discarded, cannot fill E.i.1.1a as the guide describes it.</li>
+  </ul>
+  <p>Those losses are a patient safety problem and a compliance problem. A miscoded serious event can hide in the wrong Preferred Term, drop out of an SMQ, or appear as a different diagnosis in a periodic table. A case that cannot be coded from the source also fails the ICSR content rules that ask for the reporter's words and the event term. Follow up is required when the first note is thin. Follow up is slower, and less reliable, when the first note was rewritten.</p>
+  <p><a href="https://aeconnect.io/solutions/pv-case-intake/">PV case intake</a> is the form those fields belong on. Unknown is allowed. A blank that nobody noticed is not. <a href="https://aeconnect.io/blog/pv-case-intake-forms/">PV case intake forms</a> are the practical list of what the first record should hold before anyone codes.</p>
+
+  <h2>What a structured intake form has to capture for coding</h2>
+  <p>A small team can check a new case this week without a new system. The same fields are what an electronic intake form should make hard to skip.</p>
+  <ol>
+    <li>Save the reporter's verbatim words for every event, in the language received. Do not replace them with a Preferred Term.</li>
+    <li>Save onset and resolution dates, or mark them unknown and start follow up. Do not leave "last week" as the only timing.</li>
+    <li>Record whether the reporter stated a diagnosis, a provisional diagnosis, or only signs and symptoms. Keep the signs even when a diagnosis is present, so the coder can apply the organisation's chosen option.</li>
+    <li>Save age, sex, and other context that can change term selection, including a procedure, a medication error, lack of effect, or a product quality issue.</li>
+    <li>Keep each event as its own line. Two events in one sentence still need two verbatim phrases and, later, two LLTs.</li>
+    <li>A person selects the current LLT, checks the hierarchy, and records the MedDRA version. A suggested term is not that selection until the reviewer accepts or overrides it.</li>
+  </ol>
+  <p>An electronic intake form does not code the case by itself. It keeps the verbatim and the structured fields on one record, and it can flag missing information for follow up: a blank onset date, a missing reporter, a diagnosis written without the symptoms, or an event line that has no text. The person who reviews the case can see what is still unknown before the reporting clock runs out.</p>
+  <p><a href="https://aeconnect.io/blog/ai-pharmacovigilance-case-processing/">AI pharmacovigilance case processing</a> can draft seriousness, a suggested MedDRA preferred term and system organ class, WHO-UMC causality, expectedness, whether regulatory reporting looks required, and a reporting timeline, each with a short rationale. That draft is decision support. A reviewer accepts or overrides every field. The draft does not select the official LLT for the ICSR, it does not replace the company's MedDRA license or coding guidelines, and it does not send the file to a regulator. Points to Consider section 2.2 already requires human oversight when an IT tool proposes a term.</p>
+  <p>AE Connect is a reporter facing adverse event electronic form for patients, HCPs and caregivers, which the company configures easily without IT or code. A safety person can also paste a narrative or upload a PDF, Word file, text, email, CSV, or image. Parsing runs in the browser. Your team loads the E2B(R3) file and the case PDF into <a href="https://aeconnect.io/integrations/oracle-argus/">Oracle Argus</a>, ArisGlobal LifeSphere, or Veeva Vault Safety, which remain the system of record. The <a href="https://aeconnect.io/integrations/">integrations</a> page is that handoff. Teams without one of those safety databases can keep the case in AE Connect. That is the smaller, lower cost safety database for a full individual case safety report and an E2B(R3) file. <a href="https://aeconnect.io/solutions/e2b-r3/">E2B(R3) case preparation</a> is that file. AE Connect is 21 CFR Part 11 validated. Validated by QORO for its intended use. Validation summary available on request. Product names belong to their owners. A 14 day sandbox starts with your name, a company email, a password, your company name, and your role. After you verify the email, you are the admin of a new organization. The sandbox has unlimited cases. Annual plans are Starter, Growth, and Scale. This page does not list prices. The trial page is <a href="https://aeconnect.io/trial/">/trial/</a>. Questions go to <a href="mailto:info@qfsnow.com">info@qfsnow.com</a>.</p>
+  <p>The handoff is only as clean as the intake. If the verbatim, the onset date, the language, and the diagnosis versus symptom distinction arrived as saved fields, the person who prepares the E2B(R3) file can fill E.i.1.1a, E.i.2.1a, E.i.2.1b, and E.i.4 without reconstructing a thread. If those facts lived only in a forwarded sentence, Argus, LifeSphere, and Vault Safety inherit a code with no source text. They can store an LLT. They cannot recover a verbatim nobody kept.</p>
+
+  <div class="cta">
+    <h2>Open a case with the verbatim term on it</h2>
+    <p>Paste the email or upload the note. A company email starts a 14 day sandbox trial. You accept or override every field, including the MedDRA suggestion. Questions go to <a href="mailto:info@qfsnow.com">info@qfsnow.com</a>.</p>
+    <p><a class="btn" href="https://app.aeconnect.io/register">Start a 14 day trial</a> <a class="btn" href="https://aeconnect.io/demo/">Book a demo</a></p>
+  </div>
+
+  <section class="faq">
+    <h2>FAQ</h2>
+    <h3>What is MedDRA, and who maintains it?</h3>
+    <p>MedDRA is the Medical Dictionary for Regulatory Activities. ICH developed it in the late 1990s and launched the terminology in 1999 as ICH M1. It is a standardised medical terminology for sharing regulatory information on human medical products. The MedDRA Maintenance and Support Services Organization, the MSSO, maintains, distributes, and supports MedDRA under the ICH MedDRA Steering Committee. The hierarchy has five levels: System Organ Class, High Level Group Term, High Level Term, Preferred Term, and Lowest Level Term. ICH states that MedDRA is updated twice per year. English releases are issued on 1 March (the X.0 release) and 1 September (the X.1 release).</p>
+    <h3>Why must the reporter's verbatim term be kept exactly?</h3>
+    <p>MedDRA Term Selection: Points to Consider says the Lowest Level Term that most accurately reflects the reported verbatim information should be selected, and that a single letter difference in the verbatim text can change the term. The same document says all information relevant for term selection, including contextual information, needs to be available to coders, autoencoding systems, and reviewers. ICH E2B(R3) stores the original reporter words in E.i.1.1a, and the MedDRA LLT code in E.i.2.1b. If intake rewrites the reporter's words, the coder is no longer coding the report that arrived.</p>
+    <h3>Should a coder select the LLT or the PT?</h3>
+    <p>Select a current Lowest Level Term. Points to Consider section 2.4 says always select a Lowest Level Term, and section 2.5 says non current LLTs should not be used. Each LLT is linked to only one Preferred Term, so the PT, HLT, HLGT, and SOC follow from that LLT. Section 2.9 says to check the hierarchy above the LLT so the placement still reflects the reported term. EU GVP Module VI says MedDRA should be used at the LLT level in ICSRs. ICH E2B(R3) E.i.2.1b captures the MedDRA LLT most closely corresponding to the reaction as reported.</p>
+    <h3>How does MedDRA appear in an E2B(R3) ICSR?</h3>
+    <p>For each reaction or event, E.i.1.1a holds the reporter's words in the native language, E.i.1.2 holds an English translation for international transmission, E.i.2.1a holds the MedDRA version, and E.i.2.1b holds the MedDRA LLT code. The implementation guide requires E.i.2.1a and E.i.2.1b, and it allows only one MedDRA version per ICSR. Other MedDRA coded elements include medical history, indication, cause of death, test name, and the sender's diagnosis. FDA's regional E2B(R3) guide says to use the LLT and to record the LLT as the MedDRA numeric code rather than the LLT name, when possible.</p>
+    <h3>What should intake capture so a coder can select the right LLT?</h3>
+    <p>Keep the reporter's verbatim words for every event, the language of those words, onset and resolution dates, whether a diagnosis was stated or only signs and symptoms, whether a diagnosis is provisional, age and sex when they change the term, and the surrounding context such as a procedure, a medication error, or a product quality issue. Points to Consider section 2.1 says clarification should be obtained for data that are ambiguous, confusing, or unintelligible. Follow up can ask for that clarification. It cannot restore a verbatim sentence that intake never saved.</p>
+  </section>
+
+  <div class="related">
+    <h2>Sources</h2>
+    <ol>
+      <li>ICH. MedDRA: Medical Dictionary for Regulatory Activities. Twice yearly updates. <a href="https://ich.org/guidelines-products/meddra/">ICH</a>. ICH M1, adopted 1 January 1999, terminology launched 1999. <a href="https://ich.org/guidelines/m1/">ICH M1</a>.</li>
+      <li>MedDRA MSSO. Maintenance and Support Services Organization. <a href="https://www.meddra.org/about-meddra/organisation/msso">MSSO</a>. Hierarchy: SOC, HLGT, HLT, PT, LLT. <a href="https://www.meddra.org/how-to-use/basics/hierarchy">MedDRA hierarchy</a>.</li>
+      <li>MedDRA MSSO. English MedDRA releases on 1 March (X.0) and 1 September (X.1); translations on 15 March and 15 September. MedDRA User Portfolio. <a href="https://files.meddra.org/www/Website%20Files/Fact%20Sheets/000256R3_user_port.pdf">MSSO user portfolio</a>.</li>
+      <li>ICH. MedDRA Term Selection: Points to Consider, Release 4.26, March 2026. Sections 1.3, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.9, 2.10, and 3.1. <a href="https://admin.meddra.org/sites/default/files/guidance/file/001329_termselptc_r4_26_mar2026.pdf">MSSO</a>. Current documents: <a href="https://www.meddra.org/how-to-use/support-documentation/english?current=true">support documentation</a>.</li>
+      <li>ICH E2B(R3) individual case safety report specification and implementation guide. Data elements E.i.1.1a, E.i.1.1b, E.i.1.2, E.i.2.1a, E.i.2.1b, and E.i.4. <a href="https://ich.org/guidelines-products/estri/ich-e2br3-implementation-guide-and-qa/">ICH</a>.</li>
+      <li>U.S. Food and Drug Administration. FDA Regional Implementation Guide for E2B(R3) Electronic Transmission of Individual Case Safety Reports for Drug and Biological Products. Terminology and MedDRA version. <a href="https://www.fda.gov/media/98536/download">FDA</a>. E2B(R3) implementation guide. <a href="https://www.fda.gov/media/81904/download">FDA</a>.</li>
+      <li>European Medicines Agency. Guideline on good pharmacovigilance practices (GVP) Module VI (Rev 2), EMA/873138/2011 Rev 2. MedDRA at LLT, and section VI.C.6.2.2.3. <a href="https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/guideline-good-pharmacovigilance-practices-gvp-module-vi-collection-management-submission-reports-suspected-adverse-reactions-medicinal-products-rev-2_en.pdf">EMA</a>.</li>
+      <li>21 CFR 314.80, Postmarketing reporting of adverse drug experiences. Paragraph (f)(2). <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-314/subpart-B/section-314.80">eCFR</a>.</li>
+      <li>MedDRA MSSO. Standardised MedDRA Queries. <a href="https://www.meddra.org/how-to-use/tools/smqs">SMQs</a>.</li>
+      <li>MedDRA MSSO. Subscription types, process, and current rates. <a href="https://www.meddra.org/subscription/subscription-type">types</a>, <a href="https://www.meddra.org/subscription/process">process</a>, <a href="https://www.meddra.org/subscription-rates">rates</a>.</li>
+    </ol>
+    <h2>On this site</h2>
+    <ul>
+      <li><a href="https://aeconnect.io/solutions/pv-case-intake/">PV case intake</a></li>
+      <li><a href="https://aeconnect.io/solutions/e2b-r3/">E2B(R3) case preparation</a></li>
+      <li><a href="https://aeconnect.io/integrations/oracle-argus/">Oracle Argus E2B(R3) files</a></li>
+      <li><a href="https://aeconnect.io/integrations/">Works with Argus, LifeSphere, and Vault Safety</a></li>
+      <li><a href="https://aeconnect.io/blog/icsr-intake/">ICSR intake</a></li>
+      <li><a href="https://aeconnect.io/blog/e2b-r3-icsr-submissions/">E2B(R3) ICSR submissions</a></li>
+      <li><a href="https://aeconnect.io/blog/follow-up-reports-missing-information/">Follow up reports and missing information</a></li>
+      <li><a href="https://aeconnect.io/blog/aggregate-reports-psur-pbrer-dsur/">PSUR, PBRER, and DSUR</a></li>
+      <li><a href="https://aeconnect.io/blog/causality-assessment-pharmacovigilance/">Causality assessment in pharmacovigilance</a></li>
+      <li><a href="https://aeconnect.io/blog/day-zero-pharmacovigilance-reporting-clock/">Day 0 in pharmacovigilance</a></li>
+      <li><a href="https://aeconnect.io/blog/ai-pharmacovigilance-case-processing/">AI pharmacovigilance case processing</a></li>
+      <li><a href="https://aeconnect.io/blog/pv-case-intake-forms/">PV case intake forms</a></li>
+      <li><a href="https://aeconnect.io/trial/">Start a 14 day trial</a></li>
+      <li><a href="https://aeconnect.io/demo/">Book a demo</a></li>
+    </ul>
+  </div>
+</main>
+<footer>
+  <span>© 2026 QORO Intelligence Inc.</span>
+  <span><a href="https://aeconnect.io/privacy/">Privacy</a> · <a href="https://aeconnect.io/terms/">Terms</a> · <a href="https://aeconnect.io/blog/">Blog</a> · <a href="mailto:info@qfsnow.com">info@qfsnow.com</a></span>
+</footer>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ab1964ff4f094aefa751d8207c50f059"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
